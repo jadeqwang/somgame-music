@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Game music loop preview</title>
+<style>
+  :root { --bg:#16181d; --card:#20232a; --fg:#e8e6e3; --dim:#9a9fa8; --intro:#4a5568; --loop:#6fb38a; --accent:#f0b85a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width: 820px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: var(--dim); margin: 0 0 20px; }
+  #picker { display:none; background:var(--card); padding:16px; border-radius:10px; margin-bottom:18px; }
+  #picker code { background:#0003; padding:1px 5px; border-radius:4px; }
+  .controls { display:flex; gap:14px; align-items:center; flex-wrap:wrap; margin-bottom:16px; color:var(--dim); }
+  .track { background:var(--card); border-radius:10px; padding:14px 16px; margin-bottom:12px; border:2px solid transparent; }
+  .track.playing { border-color: var(--loop); }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .name { font-weight:600; flex:1; min-width:200px; }
+  .meta { color:var(--dim); font-size:13px; }
+  button { background:#2d323c; color:var(--fg); border:1px solid #3a404c; border-radius:7px; padding:6px 12px; font:inherit; font-size:14px; cursor:pointer; }
+  button:hover { background:#363c48; }
+  button.primary { background:var(--loop); color:#102016; border-color:var(--loop); font-weight:600; min-width:76px; }
+  button:disabled { opacity:.45; cursor:default; }
+  .bar { position:relative; height:26px; margin-top:12px; border-radius:6px; overflow:hidden; background:var(--intro); cursor:pointer; }
+  .bar .loopzone { position:absolute; top:0; bottom:0; background:var(--loop); opacity:.55; }
+  .bar .head { position:absolute; top:0; bottom:0; width:2px; background:var(--accent); display:none; }
+  .bar .lbl { position:absolute; top:4px; font-size:12px; color:#fff; pointer-events:none; text-shadow:0 1px 2px #000a; }
+  .status { margin-top:6px; font-size:13px; color:var(--dim); min-height:1.2em; font-variant-numeric: tabular-nums; }
+  .legend span { display:inline-block; width:12px; height:12px; border-radius:3px; vertical-align:-1px; margin-right:4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Game music loop preview</h1>
+  <p class="sub">Plays the files in <code>loops/</code> gaplessly, the way a game engine would: the intro (grey) plays once, then the green part repeats forever.</p>
+
+  <div id="picker">
+    <p>Your browser won't let this page read <code>loops/</code> on its own when opened as a file. Pick the <code>loops</code> folder once, or open this page through a local server (<code>python3 -m http.server</code> in this folder, then visit <code>localhost:8000/preview.html</code>).</p>
+    <input type="file" id="dir" webkitdirectory multiple>
+  </div>
+
+  <div class="controls">
+    <label>Volume <input type="range" id="vol" min="0" max="1" step="0.01" value="0.8"></label>
+    <span class="legend"><span style="background:var(--intro)"></span>intro &nbsp; <span style="background:var(--loop)"></span>loop</span>
+    <span>Click the bar to jump. <b>Hear seam</b> starts 6 s before the loop point.</span>
+  </div>
+
+  <div id="tracks"></div>
+</main>
+
+<script>
+const SR = 48000;
+const ctx = new (window.AudioContext || window.webkitAudioContext)();
+const gain = ctx.createGain(); gain.connect(ctx.destination);
+document.getElementById('vol').oninput = e => gain.gain.value = +e.target.value;
+gain.gain.value = 0.8;
+
+let source = null, current = null, startedAt = 0, startOffset = 0, raf = 0;
+let getBytes = null;   // name -> Promise<ArrayBuffer>
+const buffers = {};
+const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+async function init() {
+  try {
+    const r = await fetch('loops/loop_points.json');
+    if (!r.ok) throw 0;
+    const points = await r.json();
+    getBytes = name => fetch('loops/' + encodeURIComponent(name)).then(r => r.arrayBuffer());
+    render(points);
+  } catch {
+    document.getElementById('picker').style.display = 'block';
+    document.getElementById('dir').onchange = async e => {
+      const files = {};
+      for (const f of e.target.files) files[f.name] = f;
+      if (!files['loop_points.json']) { alert('That folder has no loop_points.json — pick the "loops" folder.'); return; }
+      getBytes = name => files[name].arrayBuffer();
+      document.getElementById('picker').style.display = 'none';
+      render(JSON.parse(await files['loop_points.json'].text()));
+    };
+  }
+}
+
+function render(points) {
+  const box = document.getElementById('tracks'); box.innerHTML = '';
+  for (const [mp3, p] of Object.entries(points)) {
+    const stem = mp3.replace(/\.mp3$/, '');
+    const t = { stem, file: `${stem} - intro+loop.ogg`, a: p.loop_start / SR, b: p.loop_end / SR };
+    const el = document.createElement('div'); el.className = 'track';
+    el.innerHTML = `
+      <div class="row">
+        <div class="name">${stem.replace(' _ ', ' / ')}</div>
+        <span class="meta">intro ${fmt(t.a)} · loop ${fmt(t.b - t.a)}</span>
+        <button class="primary">Play</button>
+        <button class="seam">Hear seam</button>
+      </div>
+      <div class="bar">
+        <div class="loopzone" style="left:${t.a / t.b * 100}%;right:0"></div>
+        <span class="lbl" style="left:6px">intro</span>
+        <span class="lbl" style="left:calc(${t.a / t.b * 100}% + 6px)">loop ↺</span>
+        <div class="head"></div>
+      </div>
+      <div class="status"></div>`;
+    t.el = el;
+    el.querySelector('.primary').onclick = () => (current === t ? stop() : play(t, 0));
+    el.querySelector('.seam').onclick = () => play(t, Math.max(t.a, t.b - 6));
+    el.querySelector('.bar').onclick = e => {
+      const r = e.currentTarget.getBoundingClientRect();
+      play(t, (e.clientX - r.left) / r.width * t.b);
+    };
+    box.appendChild(el);
+  }
+}
+
+async function load(t) {
+  if (!buffers[t.file]) {
+    t.el.querySelector('.status').textContent = 'Loading…';
+    buffers[t.file] = await ctx.decodeAudioData(await getBytes(t.file));
+  }
+  return buffers[t.file];
+}
+
+async function play(t, offset) {
+  await ctx.resume();
+  const buf = await load(t);
+  stop();
+  source = ctx.createBufferSource();
+  source.buffer = buf;
+  source.loop = true;
+  source.loopStart = t.a;
+  source.loopEnd = t.b;
+  source.connect(gain);
+  source.start(0, offset);
+  current = t; startedAt = ctx.currentTime; startOffset = offset;
+  t.el.classList.add('playing');
+  t.el.querySelector('.primary').textContent = 'Stop';
+  t.el.querySelector('.head').style.display = 'block';
+  tick();
+}
+
+function stop() {
+  if (source) { source.stop(); source.disconnect(); source = null; }
+  cancelAnimationFrame(raf);
+  if (current) {
+    const el = current.el;
+    el.classList.remove('playing');
+    el.querySelector('.primary').textContent = 'Play';
+    el.querySelector('.head').style.display = 'none';
+    el.querySelector('.status').textContent = '';
+  }
+  current = null;
+}
+
+function tick() {
+  const t = current; if (!t) return;
+  const raw = startOffset + ctx.currentTime - startedAt;
+  const len = t.b - t.a;
+  let pos = raw, loops = 0;
+  if (raw >= t.b) { loops = Math.floor((raw - t.a) / len); pos = t.a + (raw - t.a) % len; }
+  t.el.querySelector('.head').style.left = (pos / t.b * 100) + '%';
+  t.el.querySelector('.status').textContent =
+    `${fmt(pos)} / ${fmt(t.b)} · ${pos < t.a && loops === 0 ? 'intro' : 'looping'}` +
+    (loops ? ` · looped ${loops}×` : '');
+  raf = requestAnimationFrame(tick);
+}
+
+init();
+</script>
+</body>
+</html>
