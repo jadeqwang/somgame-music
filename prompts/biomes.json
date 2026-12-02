@@ -1,0 +1,18 @@
+{
+  "_note": "Overworld biome tracks. Base matches grassland/forest (hall reverb, not cave). Form repeats Theme A so make_loops.py can cut a 2+ min loop. Call audio-create with instrumental=true, duration=240, duration_strict=false, model=v6-wild.",
+  "negative_style": "vocals, sung lyrics, spoken word, chanting, EDM drop, dubstep, lo-fi, trap beat, fade out, long ambient intro",
+  "tracks": [
+    {
+      "id": "desert",
+      "title": "desert / overworld",
+      "style": "Cinematic orchestral game score, modern film score, close-miked acoustic instruments, organic, lush hall reverb; overworld exploration, warm, sun-baked and adventurous, D Phrygian dominant, 92 BPM, steady loping camel-gait rhythm on frame drum and darbuka, oud melody, breathy ney flute answering, plucked kanun shimmer, low pizzicato strings, soft finger cymbals, warm French horn counterline, heat-haze string pads, seamless loop back to the first bar, instrumental",
+      "lyrics": "[Instrumental]\n[Mood: endless golden dunes, heat shimmer, a caravan crossing at a steady walk]\n\n[Short Intro: frame drum gait and a single oud phrase, full tempo within two bars]\n\n[Theme A: oud melody over loping frame drum and pizzicato]\n\n[Theme B: breathy ney flute and kanun shimmer, horn counterline]\n\n[Theme A: oud melody returns with heat-haze strings]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: breathy ney flute and kanun shimmer, horn counterline]\n\n[Theme A: oud melody over loping frame drum and pizzicato, same as the first time]\n\n[Theme B: breathy ney flute and kanun shimmer, horn counterline]\n\n[Outro: keep the gait going, seamless loop back to Theme A, no fade, no ending]"
+    },
+    {
+      "id": "mountain",
+      "title": "mountain / overworld",
+      "style": "Cinematic orchestral game score, modern film score, close-miked acoustic instruments, organic, lush hall reverb; overworld exploration, majestic, crisp and windswept, A Mixolydian, 88 BPM, steady climbing pulse, hammered dulcimer ostinato, solo French horn calls echoing across valleys, fiddle melody, warm low strings, timpani and deep tom footsteps, tin whistle highs, soft wind textures, seamless loop back to the first bar, instrumental",
+      "lyrics": "[Instrumental]\n[Mood: high peaks above the clouds, thin cold air, a long steady climb]\n\n[Short Intro: a horn call echoing and the dulcimer ostinato, full tempo within two bars]\n\n[Theme A: fiddle melody over hammered dulcimer and low strings]\n\n[Theme B: horn calls answer across the valley, tin whistle above, timpani footsteps]\n\n[Theme A: fiddle melody returns, strings fuller]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: horn calls answer across the valley, tin whistle above, timpani footsteps]\n\n[Theme A: fiddle melody over hammered dulcimer and low strings, same as the first time]\n\n[Theme B: horn calls answer across the valley, tin whistle above, timpani footsteps]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]"
+    }
+  ]
+}

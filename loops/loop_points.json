@@ -103,5 +103,35 @@
     "loop_start_s": 58.166,
     "loop_end_s": 197.486,
     "loop_len_s": 139.32
+  },
+  "desert _ overworld.mp3": {
+    "tempo": 123.046875,
+    "beat_i": 152,
+    "beat_j": 420,
+    "beats": 268,
+    "score": 0.746,
+    "sim_after": 0.731,
+    "sim_before": 0.725,
+    "seam_corr": 0.336,
+    "loop_start": 3563241,
+    "loop_end": 9823811,
+    "loop_start_s": 74.234,
+    "loop_end_s": 204.663,
+    "loop_len_s": 130.429
+  },
+  "mountain _ overworld.mp3": {
+    "tempo": 117.45383522727273,
+    "beat_i": 28,
+    "beat_j": 364,
+    "beats": 336,
+    "score": 0.5937,
+    "sim_after": 0.38,
+    "sim_before": 0.637,
+    "seam_corr": 0.527,
+    "loop_start": 767930,
+    "loop_end": 8970439,
+    "loop_start_s": 15.999,
+    "loop_end_s": 186.884,
+    "loop_len_s": 170.886
   }
 }

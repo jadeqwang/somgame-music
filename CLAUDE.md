@@ -7,7 +7,7 @@ This repo holds the music for a **browser game**. Your job here is usually one o
 
 ## Layout
 
-- **Repo root `*.mp3`:** the original Suno tracks (main theme, overworld, forest, puzzle dungeon). Their loops are in `loops/`.
+- **Repo root `*.mp3`:** the original Suno tracks (main theme, overworld, forest, puzzle dungeon) and the desert and mountain biome tracks (prompts in `prompts/biomes.json`). Their loops are in `loops/`.
 - **`lan3/src/*.mp3`:** a puzzle track (`<Dungeon> - dungeon.mp3`) and a boss track (`<Dungeon> - boss.mp3`) for each LAN 3 dungeon. Their loops are in `lan3/loops/`.
 - **`lan3/tracks.json`:** one entry per dungeon, with dungeon/boss names, loop points and Suno clip ids. The game can use this as its music manifest.
 - **`prompts/`:** the Suno prompts that made the LAN 3 tracks, plus the guide for writing new ones.

@@ -1,0 +1,19 @@
+{
+  "desert": {
+    "pick": "d4b0ab9d-61b9-4df5-a7b0-1557b5417797",
+    "takes": {
+      "2a8eca80-eadd-468a-86d8-48e8b80b2e19": "9/10, no vocals, no fade (clean cadence), theme returns ~100s and ~200s, 92 BPM D minor. PICK: no fade, two returns.",
+      "d4b0ab9d-61b9-4df5-a7b0-1557b5417797": "9/10, no vocals, fades 3:48-4:02, theme returns ~160s, 92 BPM D major."
+    }
+  },
+  "mountain": {
+    "pick": "d8ff44b3-6e88-4899-aa79-f5b1ca0aff60",
+    "takes": {
+      "f891d4e0-e43d-4c6e-8091-794b7b8a608a": "9/10, no vocals, no quiet stretches, hard stop at end, theme returns ~60/120/180s, 88 BPM D major. PICK: steady energy, regular returns.",
+      "d8ff44b3-6e88-4899-aa79-f5b1ca0aff60": "9/10, no vocals, quiet dip 3:17-3:37 and energy dip 2:00-2:28, theme returns ~77/157/220s, D minor."
+    }
+  },
+  "_judge": "Suno audio-listen; unreliable, a person should audition.",
+  "_pick_reason": "User asked for the most interesting melodies. Suno listener melody scores: desert 7 vs 7 (take 2's hook is more distinctive: syncopated, refrain climbs higher; its fade-out falls after the loop end), mountain 8 vs 7.",
+  "_files": "Repo root 'desert _ overworld.mp3' and 'mountain _ overworld.mp3'; loops in loops/."
+}
