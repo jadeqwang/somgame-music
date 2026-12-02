@@ -1,8 +1,9 @@
 """Find musically matching loop points in each track and render seamless game loops.
 
-For each input file it writes, in ../loops/:
-  <name> - loop.ogg         the loop body only; loop the whole file
-  <name> - intro+loop.ogg   intro then loop body; LOOPSTART/LOOPLENGTH tags (samples)
+For each input file it writes, in ../loops/ (or --out DIR):
+  <name> - intro+loop.ogg   intro, loop body, then 0.5 s post-roll; loop from loop_start to
+                            loop_end (LOOPSTART/LOOPLENGTH/LOOPEND tags, in samples)
+  <name> - intro+loop.m4a   the same in AAC, for Safari
   <name> - seam test.ogg    last 8 s of the loop followed by its first 8 s, to hear the seam
 and loop_points.json with every choice made.
 """
@@ -23,6 +24,9 @@ HOP = 512
 W = 8            # beats of context compared on each side of a seam
 XF = 0.12        # seconds of equal-power crossfade at the seam
 MIN_LOOP_FRAC = 0.45
+MIN_LOOP_S = 120   # loops shorter than this get repetitive in a game
+# original tracks too short to hold a clean 2-minute repeat: keep their shorter, cleaner loop
+MIN_LOOP_S_OVERRIDE = {"dungeon (puzzle) (1)": 0, "grassland _ overworld (upbeat)": 0, "main theme (experimental)": 0}
 # tracks whose only strong repeat is shorter (checked by ear test via Suno's listener)
 MIN_LOOP_FRAC_OVERRIDE = {"grassland _ overworld (upbeat)": 0.3}
 
@@ -115,26 +119,34 @@ def find_loop(path):
     ok = loud > np.percentile(loud, 70) - 9
 
     S = F @ F.T
-    best = None
-    box = np.ones(SPAN) / SPAN
-    for L in range(8, n):
-        d = np.diag(S, L)                    # d[i] = sim(beat i, beat i+L)
-        if len(d) < 2 * SPAN:
-            break
-        after = np.convolve(d, box[::-1], "full")[SPAN - 1:SPAN - 1 + len(d)]  # mean d[i:i+SPAN]
-        after[len(d) - SPAN + 1:] = -1
-        before = np.full(len(d), -1.0)
-        before[SPAN:] = after[:len(d) - SPAN]                                   # mean d[i-SPAN:i]
-        for i in range(SPAN, len(d) - SPAN):
-            j = i + L
-            if beat_s[j] - beat_s[i] < MIN_LOOP_FRAC_OVERRIDE.get(Path(path).stem, MIN_LOOP_FRAC) * len(audio) or j >= n - SPAN:
-                continue
-            if not (ok[i - 1:i + 2].all() and ok[j - 1:j + 2].all()):
-                continue
-            hi, lo = max(after[i], before[i]), min(after[i], before[i])
-            score = 0.75 * hi + 0.25 * lo + 0.03 * (beat_s[j] - beat_s[i]) / len(audio)
-            if best is None or score > best[0]:
-                best = (score, i, j, after[i], before[i])
+    def search(min_len):
+        best = None
+        box = np.ones(SPAN) / SPAN
+        for L in range(8, n):
+            d = np.diag(S, L)                    # d[i] = sim(beat i, beat i+L)
+            if len(d) < 2 * SPAN:
+                break
+            after = np.convolve(d, box[::-1], "full")[SPAN - 1:SPAN - 1 + len(d)]  # mean d[i:i+SPAN]
+            after[len(d) - SPAN + 1:] = -1
+            before = np.full(len(d), -1.0)
+            before[SPAN:] = after[:len(d) - SPAN]                                   # mean d[i-SPAN:i]
+            for i in range(SPAN, len(d) - SPAN):
+                j = i + L
+                if beat_s[j] - beat_s[i] < min_len or j >= n - SPAN:
+                    continue
+                if not (ok[i - 1:i + 2].all() and ok[j - 1:j + 2].all()):
+                    continue
+                hi, lo = max(after[i], before[i]), min(after[i], before[i])
+                score = 0.75 * hi + 0.25 * lo + 0.03 * (beat_s[j] - beat_s[i]) / len(audio)
+                if best is None or score > best[0]:
+                    best = (score, i, j, after[i], before[i])
+        return best
+
+    frac_len = MIN_LOOP_FRAC_OVERRIDE.get(Path(path).stem, MIN_LOOP_FRAC) * len(audio)
+    best = search(max(frac_len, MIN_LOOP_S_OVERRIDE.get(Path(path).stem, MIN_LOOP_S) * SR))
+    if best is None:  # song too short for a 2-minute loop: take the best that fits
+        print(f"  note: {Path(path).name} is too short for a {MIN_LOOP_S}s loop", flush=True)
+        best = search(frac_len)
     score, i, j, sa, sb = best
     a, b = int(beat_s[i]), int(beat_s[j])
     beat_len = int(np.median(np.diff(beat_s)))
@@ -162,15 +174,18 @@ def render(audio, a, b):
 def write_ogg(path, data, tags=()):
     tmp = path.with_suffix(".wav")
     sf.write(tmp, data, SR, subtype="FLOAT")
-    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(tmp), "-c:a", "libvorbis", "-q:a", "7"]
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(tmp), "-c:a", "libvorbis", "-q:a", "4"]
     for k, v in tags:
         cmd += ["-metadata", f"{k}={v}"]
     subprocess.run(cmd + [str(path)], check=True)
+    if "seam test" not in path.name:  # AAC copy for Safari, which can't decode OGG Vorbis
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp), "-c:a", "aac", "-b:a", "128k",
+                        "-movflags", "+faststart", str(path.with_suffix(".m4a"))], check=True)
     tmp.unlink()
 
 
-def main(files):
-    OUT.mkdir(exist_ok=True)
+def main(files, OUT=OUT):
+    OUT.mkdir(parents=True, exist_ok=True)
     report_path = OUT / "loop_points.json"
     report = json.loads(report_path.read_text()) if report_path.exists() else {}
     for f in files:
@@ -179,8 +194,13 @@ def main(files):
         audio, info = find_loop(f)
         a, b = info["loop_start"], info["loop_end"]
         out = render(audio, a, b)
-        write_ogg(OUT / f"{name} - loop.ogg", out[a:b])
-        write_ogg(OUT / f"{name} - intro+loop.ogg", out,
+        # A browser game loops intro+loop directly with Web Audio (loopStart/loopEnd), so no
+        # separate loop-only file is written; it would double the download size.
+        # Half a second of post-roll (what follows the loop point) after loop_end: lossy encoders
+        # smear the last few ms of a file, so the real loop end must not be the file end.
+        # Players loop at loop_end (Web Audio loopEnd), never at the end of the file.
+        post = out[a:a + SR // 2]
+        write_ogg(OUT / f"{name} - intro+loop.ogg", np.concatenate([out, post]),
                   tags=[("LOOPSTART", a), ("LOOPLENGTH", b - a), ("LOOPEND", b)])
         body = out[a:b]
         k = 8 * SR
@@ -191,4 +211,9 @@ def main(files):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or sorted(ROOT.glob("*.mp3")))
+    # usage: make_loops.py [--out DIR] [files...]   (default: every MP3 in the repo root -> loops/)
+    args = sys.argv[1:]
+    out = OUT
+    if args[:1] == ["--out"]:
+        out, args = Path(args[1]).resolve(), args[2:]
+    main(args or sorted(ROOT.glob("*.mp3")), out)

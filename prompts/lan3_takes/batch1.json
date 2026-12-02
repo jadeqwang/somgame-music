@@ -1,0 +1,252 @@
+{
+  "kanek-1": {
+    "dungeon": {
+      "chosen": "d17255de-4a16-4701-9ba0-85e64363d4e5",
+      "file": "lan3/src/The Fetterdeep - dungeon.mp3",
+      "duration": 239.9,
+      "takes": [
+        {
+          "id": "335eacb2-156b-422a-a185-42709335e907",
+          "duration": 239.76,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 6,
+          "problems": "late climax, sparse parts, fade-out"
+        },
+        {
+          "id": "d17255de-4a16-4701-9ba0-85e64363d4e5",
+          "duration": 239.88,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "gentle end fade, 82 BPM"
+        }
+      ],
+      "why": "best fit+loop, calm"
+    },
+    "boss": {
+      "chosen": "a4efd654-9bde-48c8-9ef1-b5f5f72c4d48",
+      "file": "lan3/src/The Fetterdeep - boss.mp3",
+      "duration": 239.95,
+      "takes": [
+        {
+          "id": "b7c9d0ed-8f66-4910-be7e-d0f1a62a58c4",
+          "duration": 239.68,
+          "vocals": true,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "wordless choir"
+        },
+        {
+          "id": "a4efd654-9bde-48c8-9ef1-b5f5f72c4d48",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "hard-hit ending"
+        }
+      ],
+      "why": "other take has choir vocals"
+    }
+  },
+  "kanek-2": {
+    "dungeon": {
+      "chosen": "fc170a84-9710-435d-8988-f626c62abdef",
+      "file": "lan3/src/The Sunken Pharos - dungeon.mp3",
+      "duration": 239.9,
+      "takes": [
+        {
+          "id": "fc170a84-9710-435d-8988-f626c62abdef",
+          "duration": 239.88,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 6,
+          "problems": "fades to silence at end"
+        },
+        {
+          "id": "31d9c390-31be-4536-9a2d-5c244c690aa9",
+          "duration": 239.88,
+          "vocals": false,
+          "fit": 6,
+          "loopable": 6,
+          "problems": "climax, quiet drop, abrupt end"
+        }
+      ],
+      "why": "higher fit, calmer"
+    },
+    "boss": {
+      "chosen": "4d2f616a-cccb-4049-9da1-27c9541cd0f0",
+      "file": "lan3/src/The Sunken Pharos - boss.mp3",
+      "duration": 240.0,
+      "takes": [
+        {
+          "id": "4d2f616a-cccb-4049-9da1-27c9541cd0f0",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "climactic ending"
+        },
+        {
+          "id": "e305aab5-0c8d-405b-8a2d-41b5a2c01641",
+          "duration": 239.8,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "final hit + reverb tail"
+        }
+      ],
+      "why": "tie, took first"
+    }
+  },
+  "kanek-4n72-moss-0wnp-verdana-4uwv-zizi-1": {
+    "dungeon": {
+      "chosen": "7f9f445e-e027-42d3-bc72-f7010148480d",
+      "file": "lan3/src/The Windpipes - dungeon.mp3",
+      "duration": 239.6,
+      "takes": [
+        {
+          "id": "58f97883-5d17-4f07-a77f-0665545e3645",
+          "duration": 239.84,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 6,
+          "problems": "sparse stretch, fade, weak instrument match"
+        },
+        {
+          "id": "7f9f445e-e027-42d3-bc72-f7010148480d",
+          "duration": 239.56,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 7,
+          "problems": "F minor, end fade"
+        }
+      ],
+      "why": "higher fit+loop"
+    },
+    "boss": {
+      "chosen": "77aea6c7-4b31-4c3f-ba06-7e646c502410",
+      "file": "lan3/src/The Windpipes - boss.mp3",
+      "duration": 239.83,
+      "takes": [
+        {
+          "id": "680c35fa-0cb5-4075-98ef-a5eebc0bf7ca",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 10,
+          "loopable": 8,
+          "problems": "abrupt final hit"
+        },
+        {
+          "id": "77aea6c7-4b31-4c3f-ba06-7e646c502410",
+          "duration": 239.8,
+          "vocals": false,
+          "fit": 10,
+          "loopable": 9,
+          "problems": "none major"
+        }
+      ],
+      "why": "best loopable"
+    }
+  },
+  "kanek-4n72-vela-15tz-verdana-4uwv-zizi-1": {
+    "dungeon": {
+      "chosen": "c9804185-2f7f-4bb1-8eae-7238b0ed667f",
+      "file": "lan3/src/The Drowned Dynamo - dungeon.mp3",
+      "duration": 239.95,
+      "takes": [
+        {
+          "id": "c9804185-2f7f-4bb1-8eae-7238b0ed667f",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "late swells, ending hit"
+        },
+        {
+          "id": "f6e92143-ddde-458a-b119-01ddeff1395b",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 7,
+          "problems": "end fade, instruments unclear"
+        }
+      ],
+      "why": "higher fit"
+    },
+    "boss": {
+      "chosen": "439b9d73-3d01-41f6-8c64-ac02305feedf",
+      "file": "lan3/src/The Drowned Dynamo - boss.mp3",
+      "duration": 239.83,
+      "takes": [
+        {
+          "id": "1e7e915d-662c-42ec-a802-e1d8750534c0",
+          "duration": 239.8,
+          "vocals": true,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "wordless choir"
+        },
+        {
+          "id": "439b9d73-3d01-41f6-8c64-ac02305feedf",
+          "duration": 239.8,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "decisive end hit"
+        }
+      ],
+      "why": "other take has choir"
+    }
+  },
+  "kanek-4n72-zizi-1": {
+    "dungeon": {
+      "chosen": "fed93e91-3c49-4bd1-aae6-6b3655b070f8",
+      "file": "lan3/src/The Thunderworks - dungeon.mp3",
+      "duration": 240.1,
+      "takes": [
+        {
+          "id": "fed93e91-3c49-4bd1-aae6-6b3655b070f8",
+          "duration": 240.08,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "none major"
+        },
+        {
+          "id": "795a03ac-2a8b-4b22-a24e-e4e2af641a99",
+          "duration": 240.04,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "ending fade"
+        }
+      ],
+      "why": "tie, no fade"
+    },
+    "boss": {
+      "chosen": "9c406447-e833-45c2-8cdf-91bbdc6b5b70",
+      "file": "lan3/src/The Thunderworks - boss.mp3",
+      "duration": 239.64,
+      "takes": [
+        {
+          "id": "9c406447-e833-45c2-8cdf-91bbdc6b5b70",
+          "duration": 239.64,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "near clipping, hit ending"
+        },
+        {
+          "id": "be7fc54f-01e0-48c5-8624-bb764bf5aca5",
+          "duration": 239.8,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "clipping, hit ending"
+        }
+      ],
+      "why": "tie, took first"
+    }
+  }
+}

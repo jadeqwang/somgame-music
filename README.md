@@ -1,9 +1,8 @@
 # Game music
 
-The original Suno tracks are in the root folder. The seamless game loops are in `loops/`:
+The original Suno tracks are in the root folder; their seamless game loops are in `loops/`. Each LAN 3 dungeon has a puzzle track and a boss track in `lan3/` (loops in `lan3/loops/`). Each loop comes as OGG and as `.m4a` for Safari:
 
-- **`<name> - loop.ogg`:** loop the whole file.
-- **`<name> - intro+loop.ogg`:** the intro plays once, then the file loops from `loop_start_s` to the end. The points are listed in `loops/loop_points.json`.
+- **`<name> - intro+loop.ogg`:** the intro plays once, then playback loops from `loop_start_s` to `loop_end_s`. The points are listed in each folder's `loop_points.json`.
 - **`<name> - seam test.ogg`:** 16 s with the loop point in the middle. Listen to check the loop sounds right.
 
 To listen to the loops, open `preview.html` (details in that page). Use OGG, not MP3: MP3 adds a small gap every time it loops.

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "kanek-1",
+    "dungeon": "The Fetterdeep",
+    "boss": "the Oatheater",
+    "epithet": "Gaoler of Broken Oaths",
+    "heroes": "Kanek",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Fetterdeep - dungeon",
+        "loop_start": 4184050,
+        "loop_end": 10050384,
+        "suno_clip": "d17255de-4a16-4701-9ba0-85e64363d4e5"
+      },
+      "boss": {
+        "stem": "The Fetterdeep - boss",
+        "loop_start": 691025,
+        "loop_end": 6835525,
+        "suno_clip": "a4efd654-9bde-48c8-9ef1-b5f5f72c4d48"
+      }
+    }
+  },
+  {
+    "id": "kanek-2",
+    "dungeon": "The Sunken Pharos",
+    "boss": "the Unblinking",
+    "epithet": "The Lamp That Never Sleeps",
+    "heroes": "Kanek",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Sunken Pharos - dungeon",
+        "loop_start": 1331896,
+        "loop_end": 9160483,
+        "suno_clip": "fc170a84-9710-435d-8988-f626c62abdef"
+      },
+      "boss": {
+        "stem": "The Sunken Pharos - boss",
+        "loop_start": 2384039,
+        "loop_end": 9131719,
+        "suno_clip": "4d2f616a-cccb-4049-9da1-27c9541cd0f0"
+      }
+    }
+  },
+  {
+    "id": "kanek-4n72-moss-0wnp-verdana-4uwv-zizi-1",
+    "dungeon": "The Windpipes",
+    "boss": "the Howl",
+    "epithet": "The Organ's Great Stop",
+    "heroes": "Kanek, Moss, Bryony, Zizi",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Windpipes - dungeon",
+        "loop_start": 3139709,
+        "loop_end": 10052692,
+        "suno_clip": "7f9f445e-e027-42d3-bc72-f7010148480d"
+      },
+      "boss": {
+        "stem": "The Windpipes - boss",
+        "loop_start": 1561495,
+        "loop_end": 10633020,
+        "suno_clip": "77aea6c7-4b31-4c3f-ba06-7e646c502410"
+      }
+    }
+  },
+  {
+    "id": "kanek-4n72-vela-15tz-verdana-4uwv-zizi-1",
+    "dungeon": "The Drowned Dynamo",
+    "boss": "the Tempest Engine",
+    "epithet": "The Dynamo with One Eye Open",
+    "heroes": "Kanek, Vela, Bryony, Zizi",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Drowned Dynamo - dungeon",
+        "loop_start": 868240,
+        "loop_end": 10535104,
+        "suno_clip": "c9804185-2f7f-4bb1-8eae-7238b0ed667f"
+      },
+      "boss": {
+        "stem": "The Drowned Dynamo - boss",
+        "loop_start": 3106272,
+        "loop_end": 10796519,
+        "suno_clip": "439b9d73-3d01-41f6-8c64-ac02305feedf"
+      }
+    }
+  },
+  {
+    "id": "kanek-4n72-zizi-1",
+    "dungeon": "The Thunderworks",
+    "boss": "the Wirewidow",
+    "epithet": "Spinner of the Storm Jar",
+    "heroes": "Kanek, Zizi",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Thunderworks - dungeon",
+        "loop_start": 3692530,
+        "loop_end": 10143200,
+        "suno_clip": "fed93e91-3c49-4bd1-aae6-6b3655b070f8"
+      },
+      "boss": {
+        "stem": "The Thunderworks - boss",
+        "loop_start": 643099,
+        "loop_end": 7211549,
+        "suno_clip": "9c406447-e833-45c2-8cdf-91bbdc6b5b70"
+      }
+    }
+  },
+  {
+    "id": "moss-0wnp-vela-1",
+    "dungeon": "The Star Orchard",
+    "boss": "the Starveling",
+    "epithet": "The Star in the Stump",
+    "heroes": "Moss, Vela",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Star Orchard - dungeon",
+        "loop_start": 3693644,
+        "loop_end": 10091504,
+        "suno_clip": "d8ee753b-eb6d-4ecf-b596-eb24626ca579"
+      },
+      "boss": {
+        "stem": "The Star Orchard - boss",
+        "loop_start": 443594,
+        "loop_end": 10595641,
+        "suno_clip": "ffeb8f66-a008-4d78-aa07-d0e090b76022"
+      }
+    }
+  },
+  {
+    "id": "moss-0wnp-verdana-1",
+    "dungeon": "The Drowned Orchard",
+    "boss": "the Gnawroot",
+    "epithet": "Devourer Beneath the Orchard",
+    "heroes": "Moss, Bryony",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Drowned Orchard - dungeon",
+        "loop_start": 305388,
+        "loop_end": 7471565,
+        "suno_clip": "eb90a1f1-5f41-4aa9-94af-3b6970decbba"
+      },
+      "boss": {
+        "stem": "The Drowned Orchard - boss",
+        "loop_start": 3294632,
+        "loop_end": 9689742,
+        "suno_clip": "1e6a7142-ad53-40c1-9c64-fe91e3575888"
+      }
+    }
+  },
+  {
+    "id": "moss-1",
+    "dungeon": "The Bramble Den",
+    "boss": "Old Gullet",
+    "epithet": "The Toad Who Swallows Grudges",
+    "heroes": "Moss",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Bramble Den - dungeon",
+        "loop_start": 997529,
+        "loop_end": 7237749,
+        "suno_clip": "ac30db14-21a6-4681-b690-05d67ffb232d"
+      },
+      "boss": {
+        "stem": "The Bramble Den - boss",
+        "loop_start": 3146396,
+        "loop_end": 10830134,
+        "suno_clip": "87236fa5-7347-4ff0-a7b4-b97f275934da"
+      }
+    }
+  },
+  {
+    "id": "vela-1",
+    "dungeon": "The Gorger's Larder",
+    "boss": "the Gorger",
+    "epithet": "Glutton of the Stolen Sacks",
+    "heroes": "Vela",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Gorger's Larder - dungeon",
+        "loop_start": 3130792,
+        "loop_end": 8994315,
+        "suno_clip": "aae6091c-3956-476d-9aff-63a8dbcb93a2"
+      },
+      "boss": {
+        "stem": "The Gorger's Larder - boss",
+        "loop_start": 2243604,
+        "loop_end": 8281091,
+        "suno_clip": "6b2e69e1-d075-46c0-bb7c-8463388d1ce3"
+      }
+    }
+  },
+  {
+    "id": "vela-2",
+    "dungeon": "The Moonfold",
+    "boss": "the Duskwing",
+    "epithet": "Calf-Thief of the High Pasture",
+    "heroes": "Vela",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Moonfold - dungeon",
+        "loop_start": 2026266,
+        "loop_end": 9430734,
+        "suno_clip": "dc00f130-0512-4494-aa7c-860cbb779d8d"
+      },
+      "boss": {
+        "stem": "The Moonfold - boss",
+        "loop_start": 685453,
+        "loop_end": 10358297,
+        "suno_clip": "4a690f9e-e937-40f6-ab58-d4e666201819"
+      }
+    }
+  },
+  {
+    "id": "verdana-1",
+    "dungeon": "The Rootdeep",
+    "boss": "the Blightmaw",
+    "epithet": "The Flower That Ate the Heartwood",
+    "heroes": "Bryony",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Rootdeep - dungeon",
+        "loop_start": 2608065,
+        "loop_end": 10929628,
+        "suno_clip": "f3ac92eb-f1d9-47f6-b55e-14375e403a55"
+      },
+      "boss": {
+        "stem": "The Rootdeep - boss",
+        "loop_start": 654245,
+        "loop_end": 10478507,
+        "suno_clip": "cb8539e0-0730-422c-b516-442d2a3dc21f"
+      }
+    }
+  },
+  {
+    "id": "verdana-2",
+    "dungeon": "The Glimmerwarren",
+    "boss": "the Duskmother",
+    "epithet": "She Who Eats the Light",
+    "heroes": "Bryony",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Glimmerwarren - dungeon",
+        "loop_start": 4428138,
+        "loop_end": 10188526,
+        "suno_clip": "2599f339-ff43-411a-9a8a-76b4a05b4587"
+      },
+      "boss": {
+        "stem": "The Glimmerwarren - boss",
+        "loop_start": 396782,
+        "loop_end": 9961926,
+        "suno_clip": "2522a3b2-fe9d-474f-b6c5-a8be9372fc1b"
+      }
+    }
+  },
+  {
+    "id": "wuyin-1",
+    "dungeon": "The Hollow of Folds",
+    "boss": "the Hollow Sage",
+    "epithet": "Half-Folded Into the Void",
+    "heroes": "Wuyin",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Hollow of Folds - dungeon",
+        "loop_start": 3991231,
+        "loop_end": 11047595,
+        "suno_clip": "cc5425ba-e44a-47f8-b5af-99c0245e4791"
+      },
+      "boss": {
+        "stem": "The Hollow of Folds - boss",
+        "loop_start": 3537606,
+        "loop_end": 9762491,
+        "suno_clip": "361c3330-1771-4ac9-9d0e-8a8bc6b2d326"
+      }
+    }
+  },
+  {
+    "id": "zizi-1",
+    "dungeon": "The Lumen Cistern",
+    "boss": "the Glare",
+    "epithet": "The Neon Jelly That Drank the City's Light",
+    "heroes": "Zizi",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Lumen Cistern - dungeon",
+        "loop_start": 513811,
+        "loop_end": 9215959,
+        "suno_clip": "8872fd3b-34c7-414d-acaa-c31965c7d1fb"
+      },
+      "boss": {
+        "stem": "The Lumen Cistern - boss",
+        "loop_start": 3873088,
+        "loop_end": 9735977,
+        "suno_clip": "9396b3ea-6948-4658-8f38-39614fc6e9f3"
+      }
+    }
+  },
+  {
+    "id": "zizi-2",
+    "dungeon": "The Tilt Hall",
+    "boss": "the House",
+    "epithet": "The Machine That Always Wins",
+    "heroes": "Zizi",
+    "tracks": {
+      "dungeon": {
+        "stem": "The Tilt Hall - dungeon",
+        "loop_start": 3177604,
+        "loop_end": 8936793,
+        "suno_clip": "1aa4f83c-d8c1-457e-b085-6886bdd90412"
+      },
+      "boss": {
+        "stem": "The Tilt Hall - boss",
+        "loop_start": 2498838,
+        "loop_end": 10256329,
+        "suno_clip": "99a05290-53a1-439c-a075-8a745e9c3a39"
+      }
+    }
+  }
+]

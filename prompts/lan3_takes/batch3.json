@@ -1,0 +1,252 @@
+{
+  "verdana-1": {
+    "dungeon": {
+      "chosen": "f3ac92eb-f1d9-47f6-b55e-14375e403a55",
+      "file": "lan3/src/The Rootdeep - dungeon.mp3",
+      "duration": 239.92,
+      "takes": [
+        {
+          "id": "f3ac92eb-f1d9-47f6-b55e-14375e403a55",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 8,
+          "problems": "E minor not Phrygian; seamless endpoint uncertain"
+        },
+        {
+          "id": "3f977bf9-1811-4c1c-a81c-6c64d269e5b1",
+          "duration": 239.52,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 6,
+          "problems": "fades out; hand-drum adds propulsion"
+        }
+      ],
+      "why": "higher fit+loopable"
+    },
+    "boss": {
+      "chosen": "cb8539e0-0730-422c-b516-442d2a3dc21f",
+      "file": "lan3/src/The Rootdeep - boss.mp3",
+      "duration": 240,
+      "takes": [
+        {
+          "id": "cb8539e0-0730-422c-b516-442d2a3dc21f",
+          "duration": 240,
+          "vocals": true,
+          "fit": 8,
+          "loopable": 8,
+          "problems": "wordless choir (requested in brief); B minor measured; abrupt end"
+        },
+        {
+          "id": "435697c9-02fc-4f1d-b49f-6caec261f6d9",
+          "duration": 239.92,
+          "vocals": true,
+          "fit": 8,
+          "loopable": 5,
+          "problems": "wordless choir; gradual opening; firm ending"
+        }
+      ],
+      "why": "both only wordless choir (in brief); better loopable"
+    }
+  },
+  "verdana-2": {
+    "dungeon": {
+      "chosen": "2599f339-ff43-411a-9a8a-76b4a05b4587",
+      "file": "lan3/src/The Glimmerwarren - dungeon.mp3",
+      "duration": 239.96,
+      "takes": [
+        {
+          "id": "a5b3612b-9ea7-49e9-ba37-ca4d55b904e8",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "tail fade; motif returns 1:52"
+        },
+        {
+          "id": "2599f339-ff43-411a-9a8a-76b4a05b4587",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "fades near end; motif returns ~2:00"
+        }
+      ],
+      "why": "tie; motif returns at 2:00"
+    },
+    "boss": {
+      "chosen": "2522a3b2-fe9d-474f-b6c5-a8be9372fc1b",
+      "file": "lan3/src/The Glimmerwarren - boss.mp3",
+      "duration": 239.84,
+      "takes": [
+        {
+          "id": "0f696b4a-d46a-4354-ac83-8e499e26dcd5",
+          "duration": 239.8,
+          "vocals": true,
+          "fit": 8,
+          "loopable": 6,
+          "problems": "wordless choir near end; climactic ending"
+        },
+        {
+          "id": "2522a3b2-fe9d-474f-b6c5-a8be9372fc1b",
+          "duration": 239.84,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 6,
+          "problems": "D minor; quiet dip 2:20-3:12"
+        }
+      ],
+      "why": "no vocals preferred"
+    }
+  },
+  "wuyin-1": {
+    "dungeon": {
+      "chosen": "cc5425ba-e44a-47f8-b5af-99c0245e4791",
+      "file": "lan3/src/The Hollow of Folds - dungeon.mp3",
+      "duration": 239.64,
+      "takes": [
+        {
+          "id": "cc5425ba-e44a-47f8-b5af-99c0245e4791",
+          "duration": 239.64,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 7,
+          "problems": "no JSON given (scores estimated); fade near end; motif returns 2:40"
+        },
+        {
+          "id": "a008bd04-99f8-4e10-bc2e-95d5fbdb1f52",
+          "duration": 239.8,
+          "vocals": true,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "wordless vocal layer 1:54-3:10"
+        }
+      ],
+      "why": "no vocals preferred"
+    },
+    "boss": {
+      "chosen": "361c3330-1771-4ac9-9d0e-8a8bc6b2d326",
+      "file": "lan3/src/The Hollow of Folds - boss.mp3",
+      "duration": 239.56,
+      "takes": [
+        {
+          "id": "361c3330-1771-4ac9-9d0e-8a8bc6b2d326",
+          "duration": 239.56,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "ends on final hit"
+        },
+        {
+          "id": "c163d711-f1a5-4dd4-9cc6-2fbcafa36064",
+          "duration": 239.8,
+          "vocals": true,
+          "fit": 6,
+          "loopable": 5,
+          "problems": "wordless vocalises; soft opening; quiet interludes"
+        }
+      ],
+      "why": "no vocals, higher scores"
+    }
+  },
+  "zizi-1": {
+    "dungeon": {
+      "chosen": "8872fd3b-34c7-414d-acaa-c31965c7d1fb",
+      "file": "lan3/src/The Lumen Cistern - dungeon.mp3",
+      "duration": 239.88,
+      "takes": [
+        {
+          "id": "8872fd3b-34c7-414d-acaa-c31965c7d1fb",
+          "duration": 239.88,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "seamless boundary not confirmed"
+        },
+        {
+          "id": "245372c0-af73-4774-823e-22b073eb7927",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "gentle fade-out; quiet passage 2:02-2:48"
+        }
+      ],
+      "why": "tie; no fade/quiet stretch"
+    },
+    "boss": {
+      "chosen": "9396b3ea-6948-4658-8f38-39614fc6e9f3",
+      "file": "lan3/src/The Lumen Cistern - boss.mp3",
+      "duration": 239.76,
+      "takes": [
+        {
+          "id": "9396b3ea-6948-4658-8f38-39614fc6e9f3",
+          "duration": 239.76,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 8,
+          "problems": "F minor not F-sharp; final hit/reverb tail"
+        },
+        {
+          "id": "a247c725-a5b2-4184-b356-1ebe60f65225",
+          "duration": 239.84,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 7,
+          "problems": "F minor; ending needs edit"
+        }
+      ],
+      "why": "higher loopable"
+    }
+  },
+  "zizi-2": {
+    "dungeon": {
+      "chosen": "1aa4f83c-d8c1-457e-b085-6886bdd90412",
+      "file": "lan3/src/The Tilt Hall - dungeon.mp3",
+      "duration": 240.24,
+      "takes": [
+        {
+          "id": "1aa4f83c-d8c1-457e-b085-6886bdd90412",
+          "duration": 240.24,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "F major measured; seam not confirmed"
+        },
+        {
+          "id": "9e88a028-c707-4079-968d-b08ddae69088",
+          "duration": 240.08,
+          "vocals": false,
+          "fit": 4,
+          "loopable": 8,
+          "problems": "guitar/accordion not orchestral; C minor"
+        }
+      ],
+      "why": "much better fit"
+    },
+    "boss": {
+      "chosen": "99a05290-53a1-439c-a075-8a745e9c3a39",
+      "file": "lan3/src/The Tilt Hall - boss.mp3",
+      "duration": 239.6,
+      "takes": [
+        {
+          "id": "99a05290-53a1-439c-a075-8a745e9c3a39",
+          "duration": 239.6,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "ending seam unconfirmed"
+        },
+        {
+          "id": "e8fa5f73-837f-46ed-b7f5-92035ed8a6b2",
+          "duration": 239.88,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "definitive ending; brief dips"
+        }
+      ],
+      "why": "higher loopable"
+    }
+  }
+}

@@ -9,16 +9,18 @@
     "dungeon_track": {
       "title": "The Fetterdeep (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, brooding and patient, D minor, 84 BPM, rattling chain and soft anvil percussion, low pizzicato basses like dripping water, felt piano ostinato, contrabassoon, a lone French horn phrase glowing warm amber, distant rolling thunder, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: deep stone gaol, ancient chains, quiet menace]\n\n[Short Intro: low pizzicato drips and a single chain rattle, full tempo within two bars]\n\n[Theme A: felt piano ostinato over low strings, chain percussion keeping time]\n\n[Theme B: the lone horn phrase rises warm and amber, harp answers]\n\n[Theme A: ostinato returns with soft anvil strikes and distant thunder]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: deep stone gaol, ancient chains, quiet menace]\n\n[Short Intro: low pizzicato drips and a single chain rattle, full tempo within two bars]\n\n[Theme A: felt piano ostinato over low strings, chain percussion keeping time]\n\n[Theme B: the lone horn phrase rises warm and amber, harp answers]\n\n[Theme A: ostinato returns with soft anvil strikes and distant thunder]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: the lone horn phrase rises warm and amber, harp answers]\n\n[Theme A: felt piano ostinato over low strings, chain percussion keeping time, same as the first time]\n\n[Theme B: the lone horn phrase rises warm and amber, harp answers]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Oatheater (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, heavy and furious, D minor, 150 BPM, anvil strikes on every downbeat, rattling chain percussion, war drums, snarling low brass, driving spiccato string ostinato, a bright golden trumpet motif fighting the low brass, thunder-crack cymbals, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: chained demon gaoler, iron and lightning]\n\n[Short Intro: three anvil hits and a chain crash, full tempo from the first bar]\n\n[Phase 1 - Bound: lumbering low brass riff dragging against chains, stomping drums]\n\n[Phase 2 - The Gold Oath: golden trumpet motif rises against the low brass, strings tug back and forth]\n\n[Phase 3 - Unbound: full fury, faster ostinato, anvils and thunder, horns roaring]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: chained demon gaoler, iron and lightning]\n\n[Short Intro: three anvil hits and a chain crash, full tempo from the first bar]\n\n[Phase 1 - Bound: lumbering low brass riff dragging against chains, stomping drums]\n\n[Phase 2 - The Gold Oath: golden trumpet motif rises against the low brass, strings tug back and forth]\n\n[Phase 3 - Unbound: full fury, faster ostinato, anvils and thunder, horns roaring]\n\n[Phase 1 - Bound: lumbering low brass riff dragging against chains, stomping drums, same as the first time]\n\n[Phase 2 - The Gold Oath: golden trumpet motif rises against the low brass, strings tug back and forth]\n\n[Phase 3 - Unbound: full fury, faster ostinato, anvils and thunder, horns roaring, biggest]\n\n[Phase 1 - Bound: lumbering low brass riff dragging against chains, stomping drums]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -31,16 +33,18 @@
     "dungeon_track": {
       "title": "The Sunken Pharos (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, eerie but wondrous, A minor, 76 BPM, slow string swells that sweep up and down every four bars like a lighthouse beam, glass harmonica, harp arpeggios, distant foghorn tuba, sea-swell cymbal rolls, breathy wooden flute, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: drowned lighthouse in a cave, a lamp still awake in the dark]\n\n[Short Intro: a lone foghorn tone and harp, full tempo within two bars]\n\n[Theme A: sweeping string swells with glass harmonica melody]\n\n[Theme B: breathy flute over harp arpeggios, a slow bell tolls]\n\n[Theme A: the sweeping swells return, foghorn underneath]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: drowned lighthouse in a cave, a lamp still awake in the dark]\n\n[Short Intro: a lone foghorn tone and harp, full tempo within two bars]\n\n[Theme A: sweeping string swells with glass harmonica melody]\n\n[Theme B: breathy flute over harp arpeggios, a slow bell tolls]\n\n[Theme A: the sweeping swells return, foghorn underneath]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: breathy flute over harp arpeggios, a slow bell tolls]\n\n[Theme A: sweeping string swells with glass harmonica melody, same as the first time]\n\n[Theme B: breathy flute over harp arpeggios, a slow bell tolls]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Unblinking (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, blazing and relentless, A minor, 140 BPM, sweeping string runs like searchlight beams, booming foghorn brass, tolling bronze bell, shimmering glass harmonica highs, pounding timpani, crackling cymbal swells, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a giant glass eye burning with storm light]\n\n[Short Intro: bell toll and a blazing string sweep, full tempo from the first bar]\n\n[Phase 1 - Lidded: tense pulsing strings, each sweep opening into a brass blast]\n\n[Phase 2 - Blinded: narrow and claustrophobic, ticking percussion, glare in high glass]\n\n[Phase 3 - Unblinking: nonstop sweeping runs, full brass, a white-hot cymbal swell every eight bars]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a giant glass eye burning with storm light]\n\n[Short Intro: bell toll and a blazing string sweep, full tempo from the first bar]\n\n[Phase 1 - Lidded: tense pulsing strings, each sweep opening into a brass blast]\n\n[Phase 2 - Blinded: narrow and claustrophobic, ticking percussion, glare in high glass]\n\n[Phase 3 - Unblinking: nonstop sweeping runs, full brass, a white-hot cymbal swell every eight bars]\n\n[Phase 1 - Lidded: tense pulsing strings, each sweep opening into a brass blast, same as the first time]\n\n[Phase 2 - Blinded: narrow and claustrophobic, ticking percussion, glare in high glass]\n\n[Phase 3 - Unblinking: nonstop sweeping runs, full brass, a white-hot cymbal swell every eight bars, biggest]\n\n[Phase 1 - Lidded: tense pulsing strings, each sweep opening into a brass blast]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -53,16 +57,18 @@
     "dungeon_track": {
       "title": "The Windpipes (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, awe and ancient breath, F Dorian, 80 BPM, pipe organ chords that swell and exhale like breathing, pan flute melody, wind gusts, bronze chimes, low strings, frame drum heartbeat, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a mountain that breathes, carved into an organ]\n\n[Short Intro: one long organ breath in and out, full tempo within two bars]\n\n[Theme A: pan flute melody over breathing organ chords]\n\n[Theme B: bronze chimes and low strings, gusts sweeping across]\n\n[Theme A: the flute melody returns, the organ breathing fuller]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a mountain that breathes, carved into an organ]\n\n[Short Intro: one long organ breath in and out, full tempo within two bars]\n\n[Theme A: pan flute melody over breathing organ chords]\n\n[Theme B: bronze chimes and low strings, gusts sweeping across]\n\n[Theme A: the flute melody returns, the organ breathing fuller]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: bronze chimes and low strings, gusts sweeping across]\n\n[Theme A: pan flute melody over breathing organ chords, same as the first time]\n\n[Theme B: bronze chimes and low strings, gusts sweeping across]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Howl (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, ferocious and gusting, F minor, 160 BPM, pounding pipe organ riff with full orchestra, gusting string glissandos, taiko and stone-block percussion, howling brass, swirling flutes, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a giant stone head blowing gales]\n\n[Short Intro: a huge organ blast, full tempo from the first bar]\n\n[Phase 1 - Single gales: organ riff and taiko, string glissandos like gusts, short breath-catch stabs]\n\n[Phase 2 - Breaking stone: cracking stone percussion, gusts doubled, flutes swirling like dust devils]\n\n[Phase 3 - The cross: everything at once, organ full, brass howling in four directions]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a giant stone head blowing gales]\n\n[Short Intro: a huge organ blast, full tempo from the first bar]\n\n[Phase 1 - Single gales: organ riff and taiko, string glissandos like gusts, short breath-catch stabs]\n\n[Phase 2 - Breaking stone: cracking stone percussion, gusts doubled, flutes swirling like dust devils]\n\n[Phase 3 - The cross: everything at once, organ full, brass howling in four directions]\n\n[Phase 1 - Single gales: organ riff and taiko, string glissandos like gusts, short breath-catch stabs, same as the first time]\n\n[Phase 2 - Breaking stone: cracking stone percussion, gusts doubled, flutes swirling like dust devils]\n\n[Phase 3 - The cross: everything at once, organ full, brass howling in four directions, biggest]\n\n[Phase 1 - Single gales: organ riff and taiko, string glissandos like gusts, short breath-catch stabs]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -75,16 +81,18 @@
     "dungeon_track": {
       "title": "The Drowned Dynamo (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, industrial wonder, E minor, 96 BPM, machinery ostinato of metal percussion and col legno strings, low electrical hum drone, clarinets, felt piano, dripping water, copper chimes, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: flooded old powerhouse, machines half awake]\n\n[Short Intro: a clicking machine rhythm starts up, full tempo within two bars]\n\n[Theme A: col legno ostinato and metal percussion, clarinet melody]\n\n[Theme B: felt piano and copper chimes over the hum drone]\n\n[Theme A: the machine rhythm returns with low strings]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: flooded old powerhouse, machines half awake]\n\n[Short Intro: a clicking machine rhythm starts up, full tempo within two bars]\n\n[Theme A: col legno ostinato and metal percussion, clarinet melody]\n\n[Theme B: felt piano and copper chimes over the hum drone]\n\n[Theme A: the machine rhythm returns with low strings]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: felt piano and copper chimes over the hum drone]\n\n[Theme A: col legno ostinato and metal percussion, clarinet melody, same as the first time]\n\n[Theme B: felt piano and copper chimes over the hum drone]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Tempest Engine (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, relentless engine, E minor, 150 BPM, hammering metal percussion, surging string crescendos like electric current, brass stabs, crackling cymbals, driving timpani, humming low drone, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a giant copper dynamo with one lightning eye]\n\n[Short Intro: the engine roars up to speed, full tempo from the first bar]\n\n[Phase 1 - Idle current: steady machine groove, surging strings, brass stabs]\n\n[Phase 2 - Thrown sleds: heavier metal hits, cracking cymbals, frantic strings]\n\n[Phase 3 - Runaway: double-time drums, current racing round the orchestra, brass at full power]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a giant copper dynamo with one lightning eye]\n\n[Short Intro: the engine roars up to speed, full tempo from the first bar]\n\n[Phase 1 - Idle current: steady machine groove, surging strings, brass stabs]\n\n[Phase 2 - Thrown sleds: heavier metal hits, cracking cymbals, frantic strings]\n\n[Phase 3 - Runaway: double-time drums, current racing round the orchestra, brass at full power]\n\n[Phase 1 - Idle current: steady machine groove, surging strings, brass stabs, same as the first time]\n\n[Phase 2 - Thrown sleds: heavier metal hits, cracking cymbals, frantic strings]\n\n[Phase 3 - Runaway: double-time drums, current racing round the orchestra, brass at full power, biggest]\n\n[Phase 1 - Idle current: steady machine groove, surging strings, brass stabs]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -97,16 +105,18 @@
     "dungeon_track": {
       "title": "The Thunderworks (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, curious and inventive, G minor, 100 BPM, tiptoeing pizzicato strings, glass bottle percussion, celesta sparks, clarinet melody, soft crackling textures, harp, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: old storm-works where lightning is kept in jars]\n\n[Short Intro: glass bottle taps and pizzicato, full tempo within two bars]\n\n[Theme A: clarinet melody over tiptoeing pizzicato]\n\n[Theme B: celesta sparks and harp, a jar hums]\n\n[Theme A: the clarinet returns with glass percussion]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: old storm-works where lightning is kept in jars]\n\n[Short Intro: glass bottle taps and pizzicato, full tempo within two bars]\n\n[Theme A: clarinet melody over tiptoeing pizzicato]\n\n[Theme B: celesta sparks and harp, a jar hums]\n\n[Theme A: the clarinet returns with glass percussion]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: celesta sparks and harp, a jar hums]\n\n[Theme A: clarinet melody over tiptoeing pizzicato, same as the first time]\n\n[Theme B: celesta sparks and harp, a jar hums]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Wirewidow (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, creepy chase, G minor, 155 BPM, skittering staccato strings like eight legs, harpsichord ostinato, glass chime crashes, crackling storm cymbals, snarling low brass, pounding drums, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a giant spider with a storm-filled glass belly]\n\n[Short Intro: skittering strings drop from above, full tempo from the first bar]\n\n[Phase 1 - The hanging: creeping suspended dread, harpsichord ostinato, glass crashes]\n\n[Phase 2 - The cracked rings: frantic, cracking glass hits, brass stabs]\n\n[Phase 3 - Unstrung: full-speed chase, galloping strings and drums]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a giant spider with a storm-filled glass belly]\n\n[Short Intro: skittering strings drop from above, full tempo from the first bar]\n\n[Phase 1 - The hanging: creeping suspended dread, harpsichord ostinato, glass crashes]\n\n[Phase 2 - The cracked rings: frantic, cracking glass hits, brass stabs]\n\n[Phase 3 - Unstrung: full-speed chase, galloping strings and drums]\n\n[Phase 1 - The hanging: creeping suspended dread, harpsichord ostinato, glass crashes, same as the first time]\n\n[Phase 2 - The cracked rings: frantic, cracking glass hits, brass stabs]\n\n[Phase 3 - Unstrung: full-speed chase, galloping strings and drums, biggest]\n\n[Phase 1 - The hanging: creeping suspended dread, harpsichord ostinato, glass crashes]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -119,16 +129,18 @@
     "dungeon_track": {
       "title": "The Star Orchard (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, dreamy and starry, D-flat Lydian, 72 BPM, celesta and harp, breathy wooden flute melody, crystal bells, warm cello, soft wordless choir pad, still water, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: drowned orchard of star fruit under the hills]\n\n[Short Intro: celesta twinkle and harp, full tempo within two bars]\n\n[Theme A: breathy flute melody over celesta and harp]\n\n[Theme B: warm cello line, crystal bells]\n\n[Theme A: flute returns with a soft choir pad]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: drowned orchard of star fruit under the hills]\n\n[Short Intro: celesta twinkle and harp, full tempo within two bars]\n\n[Theme A: breathy flute melody over celesta and harp]\n\n[Theme B: warm cello line, crystal bells]\n\n[Theme A: flute returns with a soft choir pad]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: warm cello line, crystal bells]\n\n[Theme A: breathy flute melody over celesta and harp, same as the first time]\n\n[Theme B: warm cello line, crystal bells]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Starveling (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, cosmic hunger, C-sharp minor, 138 BPM, pulsing low strings, celestial wordless choir, ringing bells, a falling-star brass motif, booming timpani, glittering celesta runs, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a hungry star clenched in black roots]\n\n[Short Intro: a falling brass glissando and a bell, full tempo from the first bar]\n\n[Phase 1 - Caged: pulsing strings and choir, bells marking each charge]\n\n[Phase 2 - Rooted: heavier low brass, dragging string swells]\n\n[Phase 3 - The Eye: burning red, heartbeat timpani, brass motif blazing]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a hungry star clenched in black roots]\n\n[Short Intro: a falling brass glissando and a bell, full tempo from the first bar]\n\n[Phase 1 - Caged: pulsing strings and choir, bells marking each charge]\n\n[Phase 2 - Rooted: heavier low brass, dragging string swells]\n\n[Phase 3 - The Eye: burning red, heartbeat timpani, brass motif blazing]\n\n[Phase 1 - Caged: pulsing strings and choir, bells marking each charge, same as the first time]\n\n[Phase 2 - Rooted: heavier low brass, dragging string swells]\n\n[Phase 3 - The Eye: burning red, heartbeat timpani, brass motif blazing, biggest]\n\n[Phase 1 - Caged: pulsing strings and choir, bells marking each charge]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -141,16 +153,18 @@
     "dungeon_track": {
       "title": "The Drowned Orchard (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, melancholy and earthy, B minor, 82 BPM, woody marimba, low cello melody, bass clarinet, recorder, dripping water, soft frame drum, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a drowned orchard, something gnawing under the floor]\n\n[Short Intro: marimba and a water drip, full tempo within two bars]\n\n[Theme A: cello melody over marimba]\n\n[Theme B: recorder and bass clarinet, a faint gnawing rhythm]\n\n[Theme A: cello returns with frame drum]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a drowned orchard, something gnawing under the floor]\n\n[Short Intro: marimba and a water drip, full tempo within two bars]\n\n[Theme A: cello melody over marimba]\n\n[Theme B: recorder and bass clarinet, a faint gnawing rhythm]\n\n[Theme A: cello returns with frame drum]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: recorder and bass clarinet, a faint gnawing rhythm]\n\n[Theme A: cello melody over marimba, same as the first time]\n\n[Theme B: recorder and bass clarinet, a faint gnawing rhythm]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Gnawroot (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, burrowing menace, B minor, 148 BPM, rumbling low drums, gnawing col legno strings, bass marimba, rising tremolo strings before each strike, heavy horns, thudding impacts, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a house-sized grub-wyrm bursting from the ground]\n\n[Short Intro: a rumble rising from underground, full tempo from the first bar]\n\n[Phase 1 - Burrow and lunge: rumbling drums, tremolo rises and horn strikes]\n\n[Phase 2 - Windfall: thudding impacts, faster gnawing strings]\n\n[Phase 3 - Cave-in: collapsing percussion, frantic paired strikes, full horns]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a house-sized grub-wyrm bursting from the ground]\n\n[Short Intro: a rumble rising from underground, full tempo from the first bar]\n\n[Phase 1 - Burrow and lunge: rumbling drums, tremolo rises and horn strikes]\n\n[Phase 2 - Windfall: thudding impacts, faster gnawing strings]\n\n[Phase 3 - Cave-in: collapsing percussion, frantic paired strikes, full horns]\n\n[Phase 1 - Burrow and lunge: rumbling drums, tremolo rises and horn strikes, same as the first time]\n\n[Phase 2 - Windfall: thudding impacts, faster gnawing strings]\n\n[Phase 3 - Cave-in: collapsing percussion, frantic paired strikes, full horns, biggest]\n\n[Phase 1 - Burrow and lunge: rumbling drums, tremolo rises and horn strikes]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -163,16 +177,18 @@
     "dungeon_track": {
       "title": "The Bramble Den (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, warm, playful and protective, G major, 96 BPM, tiptoeing bassoon and pizzicato, flute and ocarina melody, hand drum, soft harp, cozy, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a mossy grotto where cubs hide in brambles]\n\n[Short Intro: pizzicato and a hand drum, full tempo within two bars]\n\n[Theme A: flute and ocarina melody over pizzicato]\n\n[Theme B: tiptoeing bassoon, harp]\n\n[Theme A: flute melody returns, warm strings]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a mossy grotto where cubs hide in brambles]\n\n[Short Intro: pizzicato and a hand drum, full tempo within two bars]\n\n[Theme A: flute and ocarina melody over pizzicato]\n\n[Theme B: tiptoeing bassoon, harp]\n\n[Theme A: flute melody returns, warm strings]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: tiptoeing bassoon, harp]\n\n[Theme A: flute and ocarina melody over pizzicato, same as the first time]\n\n[Theme B: tiptoeing bassoon, harp]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "Old Gullet (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, comic menace, D minor, 140 BPM, stomping tuba and contrabassoon, croaking low brass, timpani belly slams, frantic strings, slapstick percussion, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a great horned cave toad]\n\n[Short Intro: a timpani slam and croak, full tempo from the first bar]\n\n[Phase 1 - Tongue and slam: stomping tuba and timpani slams]\n\n[Phase 2 - Spawning: busy staccato strings, woodwinds hatching]\n\n[Phase 3 - Gorging: faster and heavier, double slams, full brass]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a great horned cave toad]\n\n[Short Intro: a timpani slam and croak, full tempo from the first bar]\n\n[Phase 1 - Tongue and slam: stomping tuba and timpani slams]\n\n[Phase 2 - Spawning: busy staccato strings, woodwinds hatching]\n\n[Phase 3 - Gorging: faster and heavier, double slams, full brass]\n\n[Phase 1 - Tongue and slam: stomping tuba and timpani slams, same as the first time]\n\n[Phase 2 - Spawning: busy staccato strings, woodwinds hatching]\n\n[Phase 3 - Gorging: faster and heavier, double slams, full brass, biggest]\n\n[Phase 1 - Tongue and slam: stomping tuba and timpani slams]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -185,16 +201,18 @@
     "dungeon_track": {
       "title": "The Gorger's Larder (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, light comedic sneaky heist, F major, 104 BPM, sneaky pizzicato and bassoon, woodblocks, pots-and-pans percussion, clarinet, a hint of retro sci-fi theremin-like glide, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: sneaking through a glutton's larder]\n\n[Short Intro: woodblock and pizzicato, full tempo within two bars]\n\n[Theme A: sneaky bassoon over pizzicato]\n\n[Theme B: clarinet and pot taps, sci-fi glide]\n\n[Theme A: bassoon returns with kitchen percussion]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: sneaking through a glutton's larder]\n\n[Short Intro: woodblock and pizzicato, full tempo within two bars]\n\n[Theme A: sneaky bassoon over pizzicato]\n\n[Theme B: clarinet and pot taps, sci-fi glide]\n\n[Theme A: bassoon returns with kitchen percussion]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: clarinet and pot taps, sci-fi glide]\n\n[Theme A: sneaky bassoon over pizzicato, same as the first time]\n\n[Theme B: clarinet and pot taps, sci-fi glide]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Gorger (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, comic but tense, F minor, 145 BPM, oompah tuba driving the orchestra, pots-and-pans hits, trombone slides, booming timpani, galloping strings, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a cottage-sized toad on a heap of stolen sacks]\n\n[Short Intro: a trombone slide and a pot crash, full tempo from the first bar]\n\n[Phase 1 - The Feast: oompah tuba and belly-flop timpani]\n\n[Phase 2 - Dripping Ceiling: falling-rock timpani, double flops]\n\n[Phase 3 - Vermin: skittering strings, full brass]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a cottage-sized toad on a heap of stolen sacks]\n\n[Short Intro: a trombone slide and a pot crash, full tempo from the first bar]\n\n[Phase 1 - The Feast: oompah tuba and belly-flop timpani]\n\n[Phase 2 - Dripping Ceiling: falling-rock timpani, double flops]\n\n[Phase 3 - Vermin: skittering strings, full brass]\n\n[Phase 1 - The Feast: oompah tuba and belly-flop timpani, same as the first time]\n\n[Phase 2 - Dripping Ceiling: falling-rock timpani, double flops]\n\n[Phase 3 - Vermin: skittering strings, full brass, biggest]\n\n[Phase 1 - The Feast: oompah tuba and belly-flop timpani]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -207,16 +225,18 @@
     "dungeon_track": {
       "title": "The Moonfold (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, moonlit pastoral lullaby, E-flat major, gentle 3/4 waltz at 84 BPM, harp, alto flute, celesta, soft tinkling bells, warm horn, felt piano, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: glowing mooncalves dozing on moss]\n\n[Short Intro: harp and soft bells, full tempo within two bars]\n\n[Theme A: alto flute waltz melody]\n\n[Theme B: celesta and warm horn]\n\n[Theme A: the waltz returns with felt piano]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: glowing mooncalves dozing on moss]\n\n[Short Intro: harp and soft bells, full tempo within two bars]\n\n[Theme A: alto flute waltz melody]\n\n[Theme B: celesta and warm horn]\n\n[Theme A: the waltz returns with felt piano]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: celesta and warm horn]\n\n[Theme A: alto flute waltz melody, same as the first time]\n\n[Theme B: celesta and warm horn]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Duskwing (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, aerial predator, C minor, 150 BPM, swooping string runs, beating-wing timpani, crimson brass, tug-of-war crescendos, gusting winds, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a barn-wide bat-drake stooping from the dark]\n\n[Short Intro: a wing-beat timpani roll, full tempo from the first bar]\n\n[Phase 1 - The Stray: swooping strings and beating timpani]\n\n[Phase 2 - The Byres: gusting winds and tug-of-war crescendos]\n\n[Phase 3 - Wary: tense and sparse, then crimson brass strikes]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a barn-wide bat-drake stooping from the dark]\n\n[Short Intro: a wing-beat timpani roll, full tempo from the first bar]\n\n[Phase 1 - The Stray: swooping strings and beating timpani]\n\n[Phase 2 - The Byres: gusting winds and tug-of-war crescendos]\n\n[Phase 3 - Wary: tense and sparse, then crimson brass strikes]\n\n[Phase 1 - The Stray: swooping strings and beating timpani, same as the first time]\n\n[Phase 2 - The Byres: gusting winds and tug-of-war crescendos]\n\n[Phase 3 - Wary: tense and sparse, then crimson brass strikes, biggest]\n\n[Phase 1 - The Stray: swooping strings and beating timpani]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -229,16 +249,18 @@
     "dungeon_track": {
       "title": "The Rootdeep (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, melancholy and sickly, E Phrygian, 78 BPM, oboe lament, bass clarinet, creaking col legno strings, low drones, sap drips, soft harp, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a dried-out druid garden]\n\n[Short Intro: a creak and a sap drip, full tempo within two bars]\n\n[Theme A: oboe lament over creaking strings]\n\n[Theme B: bass clarinet and harp, low drone]\n\n[Theme A: the oboe returns with soft strings]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a dried-out druid garden]\n\n[Short Intro: a creak and a sap drip, full tempo within two bars]\n\n[Theme A: oboe lament over creaking strings]\n\n[Theme B: bass clarinet and harp, low drone]\n\n[Theme A: the oboe returns with soft strings]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: bass clarinet and harp, low drone]\n\n[Theme A: oboe lament over creaking strings, same as the first time]\n\n[Theme B: bass clarinet and harp, low drone]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Blightmaw (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, grotesque, E minor, 142 BPM, dissonant string clusters, thorny staccato, wordless choir, heartbeat timpani, heroic horns rising when roots seize, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a colossal parasite corpse-flower]\n\n[Short Intro: a dissonant string stab, full tempo from the first bar]\n\n[Phase 1 - Pods by the buds: thorny staccato and heartbeat timpani, horns rising]\n\n[Phase 2 - Creeping pods: crawling low strings, paired lashes]\n\n[Phase 3 - Rot and one bud: spiralling dissonance, full horns]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a colossal parasite corpse-flower]\n\n[Short Intro: a dissonant string stab, full tempo from the first bar]\n\n[Phase 1 - Pods by the buds: thorny staccato and heartbeat timpani, horns rising]\n\n[Phase 2 - Creeping pods: crawling low strings, paired lashes]\n\n[Phase 3 - Rot and one bud: spiralling dissonance, full horns]\n\n[Phase 1 - Pods by the buds: thorny staccato and heartbeat timpani, horns rising, same as the first time]\n\n[Phase 2 - Creeping pods: crawling low strings, paired lashes]\n\n[Phase 3 - Rot and one bud: spiralling dissonance, full horns, biggest]\n\n[Phase 1 - Pods by the buds: thorny staccato and heartbeat timpani, horns rising]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -251,16 +273,18 @@
     "dungeon_track": {
       "title": "The Glimmerwarren (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, hushed glowing trails in gloom, A minor, 88 BPM, glockenspiel ostinato that runs in rounds, flute flutter-tongue, low dark strings, felt piano, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: glowing beetle trails in a gloomy warren]\n\n[Short Intro: glockenspiel rounds, full tempo within two bars]\n\n[Theme A: glockenspiel ostinato over low strings]\n\n[Theme B: flute flutter-tongue and felt piano]\n\n[Theme A: the rounds return]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: glowing beetle trails in a gloomy warren]\n\n[Short Intro: glockenspiel rounds, full tempo within two bars]\n\n[Theme A: glockenspiel ostinato over low strings]\n\n[Theme B: flute flutter-tongue and felt piano]\n\n[Theme A: the rounds return]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: flute flutter-tongue and felt piano]\n\n[Theme A: glockenspiel ostinato over low strings, same as the first time]\n\n[Theme B: flute flutter-tongue and felt piano]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Duskmother (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, hunt in darkness, A minor, 140 BPM, fluttering tremolo strings and flute trills like wings, deep drones, a bright glockenspiel light motif cutting through, timpani, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a colossal moth that eats light]\n\n[Short Intro: fluttering wing trills, full tempo from the first bar]\n\n[Phase 1 - Light under her: fluttering strings and glockenspiel light motif]\n\n[Phase 2 - Lures and shades: deeper drones, decoy flutters]\n\n[Phase 3 - The dark: sparse and ominous, heartbeat, the light motif guttering]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a colossal moth that eats light]\n\n[Short Intro: fluttering wing trills, full tempo from the first bar]\n\n[Phase 1 - Light under her: fluttering strings and glockenspiel light motif]\n\n[Phase 2 - Lures and shades: deeper drones, decoy flutters]\n\n[Phase 3 - The dark: sparse and ominous, heartbeat, the light motif guttering]\n\n[Phase 1 - Light under her: fluttering strings and glockenspiel light motif, same as the first time]\n\n[Phase 2 - Lures and shades: deeper drones, decoy flutters]\n\n[Phase 3 - The dark: sparse and ominous, heartbeat, the light motif guttering, biggest]\n\n[Phase 1 - Light under her: fluttering strings and glockenspiel light motif]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -273,16 +297,18 @@
     "dungeon_track": {
       "title": "The Hollow of Folds (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, meditative and uncanny, D minor pentatonic, 70 BPM, guzheng, dizi, singing bowls, reversed reverb swells, sparse low strings, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a cave of hanging void curtains]\n\n[Short Intro: a singing bowl and a reversed swell, full tempo within two bars]\n\n[Theme A: guzheng over sparse strings]\n\n[Theme B: dizi melody with singing bowls]\n\n[Theme A: guzheng returns with reversed swells]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a cave of hanging void curtains]\n\n[Short Intro: a singing bowl and a reversed swell, full tempo within two bars]\n\n[Theme A: guzheng over sparse strings]\n\n[Theme B: dizi melody with singing bowls]\n\n[Theme A: guzheng returns with reversed swells]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: dizi melody with singing bowls]\n\n[Theme A: guzheng over sparse strings, same as the first time]\n\n[Theme B: dizi melody with singing bowls]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Hollow Sage (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, xianxia battle, D minor, 150 BPM, driving guzheng and pipa tremolo with orchestra, taiko, erhu lead, gong hits, reversed void swells, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a hovering stone sage with a void heart]\n\n[Short Intro: a gong and taiko, full tempo from the first bar]\n\n[Phase 1 - The binding: guzheng tremolo and taiko, erhu lead]\n\n[Phase 2 - The held binding: tense pipa and strings]\n\n[Phase 3 - The heart: full orchestra, gongs, void swells]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a hovering stone sage with a void heart]\n\n[Short Intro: a gong and taiko, full tempo from the first bar]\n\n[Phase 1 - The binding: guzheng tremolo and taiko, erhu lead]\n\n[Phase 2 - The held binding: tense pipa and strings]\n\n[Phase 3 - The heart: full orchestra, gongs, void swells]\n\n[Phase 1 - The binding: guzheng tremolo and taiko, erhu lead, same as the first time]\n\n[Phase 2 - The held binding: tense pipa and strings]\n\n[Phase 3 - The heart: full orchestra, gongs, void swells, biggest]\n\n[Phase 1 - The binding: guzheng tremolo and taiko, erhu lead]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -295,16 +321,18 @@
     "dungeon_track": {
       "title": "The Lumen Cistern (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, luminous, aquatic and mysterious, F-sharp minor, 90 BPM, soft analog synth arpeggio with harp and flute, glassy pads, water drips, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a flooded cistern of dark neon tubes]\n\n[Short Intro: a synth arpeggio and a water drip, full tempo within two bars]\n\n[Theme A: flute over synth arpeggio and harp]\n\n[Theme B: glassy pads and harp]\n\n[Theme A: the arpeggio returns, the neon slowly relighting]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a flooded cistern of dark neon tubes]\n\n[Short Intro: a synth arpeggio and a water drip, full tempo within two bars]\n\n[Theme A: flute over synth arpeggio and harp]\n\n[Theme B: glassy pads and harp]\n\n[Theme A: the arpeggio returns, the neon slowly relighting]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: glassy pads and harp]\n\n[Theme A: flute over synth arpeggio and harp, same as the first time]\n\n[Theme B: glassy pads and harp]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the Glare (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, neon battle, F-sharp minor, 150 BPM, pulsing synth bass with orchestral strings, bright brass, shimmering arpeggios, laser-like string swoops, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a house-sized glass-and-neon jellyfish]\n\n[Short Intro: a neon synth stab, full tempo from the first bar]\n\n[Phase 1 - Line, ring, dive: pulsing synth bass, string swoops, a plunging dive]\n\n[Phase 2 - Lighthouse: sweeping brass, double dives]\n\n[Phase 3 - Glare pools: bursting synth stabs, full orchestra]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a house-sized glass-and-neon jellyfish]\n\n[Short Intro: a neon synth stab, full tempo from the first bar]\n\n[Phase 1 - Line, ring, dive: pulsing synth bass, string swoops, a plunging dive]\n\n[Phase 2 - Lighthouse: sweeping brass, double dives]\n\n[Phase 3 - Glare pools: bursting synth stabs, full orchestra]\n\n[Phase 1 - Line, ring, dive: pulsing synth bass, string swoops, a plunging dive, same as the first time]\n\n[Phase 2 - Lighthouse: sweeping brass, double dives]\n\n[Phase 3 - Glare pools: bursting synth stabs, full orchestra, biggest]\n\n[Phase 1 - Line, ring, dive: pulsing synth bass, string swoops, a plunging dive]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   },
   {
@@ -317,16 +345,18 @@
     "dungeon_track": {
       "title": "The Tilt Hall (dungeon)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, playful and mechanical, swing, B-flat major, 112 BPM, ragtime piano, pizzicato, ratchet clicks, bells, clarinet, calm, curious puzzle music, unobtrusive, leaves room to think, steady pulse, no big climaxes, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: an old game hall of brass lanes and steel balls]\n\n[Short Intro: ratchet clicks and a bell, full tempo within two bars]\n\n[Theme A: ragtime piano and clarinet]\n\n[Theme B: pizzicato and bells]\n\n[Theme A: ragtime piano returns]\n\n[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: an old game hall of brass lanes and steel balls]\n\n[Short Intro: ratchet clicks and a bell, full tempo within two bars]\n\n[Theme A: ragtime piano and clarinet]\n\n[Theme B: pizzicato and bells]\n\n[Theme A: ragtime piano returns]\n\n[Development: new variation on Theme B, same tempo and energy]\n\n[Theme B: pizzicato and bells]\n\n[Theme A: ragtime piano and clarinet, same as the first time]\n\n[Theme B: pizzicato and bells]\n\n[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     },
     "boss_track": {
       "title": "the House (boss)",
       "style": "cinematic orchestral game score, close-miked acoustic instruments, organic, modern film score, lush cave reverb, high-energy carnival, B-flat minor, 165 BPM, big-band brass hits with orchestra, frantic ragtime piano, bells, slapstick percussion, boss battle music, urgent and driving, full tempo from the first bar, no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental",
-      "lyrics": "[Instrumental]\n[Mood: a grinning brass cabinet playing pinball with you]\n\n[Short Intro: a bell and a brass hit, full tempo from the first bar]\n\n[Phase 1 - Lanes and bumpers: ragtime piano and brass hits]\n\n[Phase 2 - Multiball: bouncing percussion, frantic piano]\n\n[Phase 3 - Full tilt: everything at once, full brass]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
+      "lyrics": "[Instrumental]\n[Mood: a grinning brass cabinet playing pinball with you]\n\n[Short Intro: a bell and a brass hit, full tempo from the first bar]\n\n[Phase 1 - Lanes and bumpers: ragtime piano and brass hits]\n\n[Phase 2 - Multiball: bouncing percussion, frantic piano]\n\n[Phase 3 - Full tilt: everything at once, full brass]\n\n[Phase 1 - Lanes and bumpers: ragtime piano and brass hits, same as the first time]\n\n[Phase 2 - Multiball: bouncing percussion, frantic piano]\n\n[Phase 3 - Full tilt: everything at once, full brass, biggest]\n\n[Phase 1 - Lanes and bumpers: ragtime piano and brass hits]\n\n[Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]",
       "negative_style": "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro",
-      "instrumental": true
+      "instrumental": true,
+      "duration": 240
     }
   }
 ]

@@ -1,0 +1,252 @@
+{
+  "moss-0wnp-vela-1": {
+    "dungeon": {
+      "chosen": "d8ee753b-eb6d-4ecf-b596-eb24626ca579",
+      "file": "lan3/src/The Star Orchard - dungeon.mp3",
+      "duration": 239.6,
+      "takes": [
+        {
+          "id": "d8ee753b-eb6d-4ecf-b596-eb24626ca579",
+          "duration": 239.6,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 7,
+          "problems": "key differs; flute/choir unclear; fades"
+        },
+        {
+          "id": "3d5b93b7-2837-4672-8bb1-61b997532c5d",
+          "duration": 239.96,
+          "vocals": true,
+          "fit": 6,
+          "loopable": 6,
+          "problems": "wordless choir, crescendos, fading tail"
+        }
+      ],
+      "why": "no vocals vs wordless choir/climaxes in other"
+    },
+    "boss": {
+      "chosen": "ffeb8f66-a008-4d78-aa07-d0e090b76022",
+      "file": "lan3/src/The Star Orchard - boss.mp3",
+      "duration": 239.68,
+      "takes": [
+        {
+          "id": "946e8dab-ae4b-4fdd-883d-1574e8d320d3",
+          "duration": 239.88,
+          "vocals": true,
+          "fit": 7,
+          "loopable": 5,
+          "problems": "chanted words 3:04-3:20, quiet pullback, fade"
+        },
+        {
+          "id": "ffeb8f66-a008-4d78-aa07-d0e090b76022",
+          "duration": 239.68,
+          "vocals": true,
+          "fit": 8,
+          "loopable": 6,
+          "problems": "vocals flag = wordless choir only (per brief), no sung words; quiet fade after 3:35"
+        }
+      ],
+      "why": "only wordless choir (as briefed), higher fit; other had chanted words; not regenerated"
+    }
+  },
+  "moss-0wnp-verdana-1": {
+    "dungeon": {
+      "chosen": "eb90a1f1-5f41-4aa9-94af-3b6970decbba",
+      "file": "lan3/src/The Drowned Orchard - dungeon.mp3",
+      "duration": 239.96,
+      "takes": [
+        {
+          "id": "eb90a1f1-5f41-4aa9-94af-3b6970decbba",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 8,
+          "problems": "timbres differ; gentle taper"
+        },
+        {
+          "id": "c840ed6b-9a7b-4f78-acb9-0ef3934a9fe9",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 7,
+          "problems": "timbres differ; swells; fade"
+        }
+      ],
+      "why": "same fit, better loopable"
+    },
+    "boss": {
+      "chosen": "1e6a7142-ad53-40c1-9c64-fe91e3575888",
+      "file": "lan3/src/The Drowned Orchard - boss.mp3",
+      "duration": 239.92,
+      "takes": [
+        {
+          "id": "1e6a7142-ad53-40c1-9c64-fe91e3575888",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 6,
+          "problems": "E minor; brief reset ~1:57; hard ending"
+        },
+        {
+          "id": "280af3ad-d10f-4ae4-9a74-20728fc707ed",
+          "duration": 239.88,
+          "vocals": true,
+          "fit": 7,
+          "loopable": 7,
+          "problems": "choir vocals; clipping"
+        }
+      ],
+      "why": "other take has choir vocals"
+    }
+  },
+  "moss-1": {
+    "dungeon": {
+      "chosen": "ac30db14-21a6-4681-b690-05d67ffb232d",
+      "file": "lan3/src/The Bramble Den - dungeon.mp3",
+      "duration": 240.0,
+      "takes": [
+        {
+          "id": "ac30db14-21a6-4681-b690-05d67ffb232d",
+          "duration": 240,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 8,
+          "problems": "instruments not confirmed; resolved ending"
+        },
+        {
+          "id": "37cc1f89-ef71-4728-ad00-a8d526588ae3",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 7,
+          "loopable": 7,
+          "problems": "folk/chamber; taper"
+        }
+      ],
+      "why": "higher fit+loopable"
+    },
+    "boss": {
+      "chosen": "87236fa5-7347-4ff0-a7b4-b97f275934da",
+      "file": "lan3/src/The Bramble Den - boss.mp3",
+      "duration": 240.2,
+      "takes": [
+        {
+          "id": "a364edef-ba28-4ba1-b9c4-273d4cdd72a7",
+          "duration": 239.88,
+          "vocals": false,
+          "fit": 5,
+          "loopable": 7,
+          "problems": "Latin percussion-led, E major, abrupt end"
+        },
+        {
+          "id": "87236fa5-7347-4ff0-a7b4-b97f275934da",
+          "duration": 240.2,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 7,
+          "problems": "final hit; brief thinning"
+        }
+      ],
+      "why": "much better fit"
+    }
+  },
+  "vela-1": {
+    "dungeon": {
+      "chosen": "aae6091c-3956-476d-9aff-63a8dbcb93a2",
+      "file": "lan3/src/The Gorger's Larder - dungeon.mp3",
+      "duration": 239.64,
+      "takes": [
+        {
+          "id": "57fc18f9-81a9-4db3-b55d-205cb6050ea1",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 7,
+          "problems": "F minor; slows/decays at end"
+        },
+        {
+          "id": "aae6091c-3956-476d-9aff-63a8dbcb93a2",
+          "duration": 239.64,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 8,
+          "problems": "F minor; quiet tail"
+        }
+      ],
+      "why": "better loopable"
+    },
+    "boss": {
+      "chosen": "6b2e69e1-d075-46c0-bb7c-8463388d1ce3",
+      "file": "lan3/src/The Gorger's Larder - boss.mp3",
+      "duration": 239.76,
+      "takes": [
+        {
+          "id": "6b2e69e1-d075-46c0-bb7c-8463388d1ce3",
+          "duration": 239.76,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "brief dropouts; stinger ending"
+        },
+        {
+          "id": "17649cdc-c6ba-4e89-9d0a-74cad4fb7a17",
+          "duration": 239.8,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "sparse passages 1:21, 2:49"
+        }
+      ],
+      "why": "better loopable"
+    }
+  },
+  "vela-2": {
+    "dungeon": {
+      "chosen": "dc00f130-0512-4494-aa7c-860cbb779d8d",
+      "file": "lan3/src/The Moonfold - dungeon.mp3",
+      "duration": 239.92,
+      "takes": [
+        {
+          "id": "dc00f130-0512-4494-aa7c-860cbb779d8d",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "soft ring-out ending"
+        },
+        {
+          "id": "caea881f-cc4d-43bb-83fa-9a6d1aff13a9",
+          "duration": 239.96,
+          "vocals": false,
+          "fit": 8,
+          "loopable": 7,
+          "problems": "5 beats/bar reading; fade"
+        }
+      ],
+      "why": "higher fit+loopable"
+    },
+    "boss": {
+      "chosen": "4a690f9e-e937-40f6-ab58-d4e666201819",
+      "file": "lan3/src/The Moonfold - boss.mp3",
+      "duration": 240.24,
+      "takes": [
+        {
+          "id": "4a690f9e-e937-40f6-ab58-d4e666201819",
+          "duration": 240.24,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 8,
+          "problems": "wordless choir bits; final hit; clipping"
+        },
+        {
+          "id": "7e7d687f-976b-470c-b713-6473b4dd3858",
+          "duration": 239.92,
+          "vocals": false,
+          "fit": 9,
+          "loopable": 7,
+          "problems": "brief dips; final impact"
+        }
+      ],
+      "why": "better loopable"
+    }
+  }
+}

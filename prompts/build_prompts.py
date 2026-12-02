@@ -19,6 +19,8 @@ BOSS_TAIL = ("boss battle music, urgent and driving, full tempo from the first b
              "no slowdowns, no breakdowns to silence, seamless loop back to the first bar, instrumental")
 NEGATIVE = "vocals, sung lyrics, spoken word, EDM drop, dubstep, lo-fi, fade out, long ambient intro"
 
+# Long songs (~4 min) whose middle repeats the opening material, so a loop of
+# well over 2 minutes can be cut between the first and the last statement of Theme A.
 DUNGEON_FORM = """[Instrumental]
 [Mood: {mood}]
 
@@ -30,7 +32,15 @@ DUNGEON_FORM = """[Instrumental]
 
 [Theme A: {a2}]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]"""
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: {b}]
+
+[Theme A: {a}, same as the first time]
+
+[Theme B: {b}]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]"""
 
 BOSS_FORM = """[Instrumental]
 [Mood: {mood}]
@@ -42,6 +52,14 @@ BOSS_FORM = """[Instrumental]
 [Phase 2 - {s2}: {p2}]
 
 [Phase 3 - {s3}: {p3}]
+
+[Phase 1 - {s1}: {p1}, same as the first time]
+
+[Phase 2 - {s2}: {p2}]
+
+[Phase 3 - {s3}: {p3}, biggest]
+
+[Phase 1 - {s1}: {p1}]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]"""
 
@@ -298,12 +316,12 @@ def build():
                 title=f"{d['dungeon']} (dungeon)",
                 style=f"{BASE}, {d['d_style']}, {DUNGEON_TAIL}",
                 lyrics=DUNGEON_FORM.format(**d["d"]),
-                negative_style=NEGATIVE, instrumental=True),
+                negative_style=NEGATIVE, instrumental=True, duration=240),
             boss_track=dict(
                 title=f"{d['boss']} (boss)",
                 style=f"{BASE}, {d['b_style']}, {BOSS_TAIL}",
                 lyrics=BOSS_FORM.format(**d["b"]),
-                negative_style=NEGATIVE, instrumental=True),
+                negative_style=NEGATIVE, instrumental=True, duration=240),
         ))
     for o in out:
         for t in ("dungeon_track", "boss_track"):

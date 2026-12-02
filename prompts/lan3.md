@@ -25,7 +25,15 @@ Lyrics (structure):
 
 [Theme A: ostinato returns with soft anvil strikes and distant thunder]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: the lone horn phrase rises warm and amber, harp answers]
+
+[Theme A: felt piano ostinato over low strings, chain percussion keeping time, same as the first time]
+
+[Theme B: the lone horn phrase rises warm and amber, harp answers]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Oatheater (boss)**
@@ -46,6 +54,14 @@ Lyrics (structure):
 [Phase 2 - The Gold Oath: golden trumpet motif rises against the low brass, strings tug back and forth]
 
 [Phase 3 - Unbound: full fury, faster ostinato, anvils and thunder, horns roaring]
+
+[Phase 1 - Bound: lumbering low brass riff dragging against chains, stomping drums, same as the first time]
+
+[Phase 2 - The Gold Oath: golden trumpet motif rises against the low brass, strings tug back and forth]
+
+[Phase 3 - Unbound: full fury, faster ostinato, anvils and thunder, horns roaring, biggest]
+
+[Phase 1 - Bound: lumbering low brass riff dragging against chains, stomping drums]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -73,7 +89,15 @@ Lyrics (structure):
 
 [Theme A: the sweeping swells return, foghorn underneath]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: breathy flute over harp arpeggios, a slow bell tolls]
+
+[Theme A: sweeping string swells with glass harmonica melody, same as the first time]
+
+[Theme B: breathy flute over harp arpeggios, a slow bell tolls]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Unblinking (boss)**
@@ -94,6 +118,14 @@ Lyrics (structure):
 [Phase 2 - Blinded: narrow and claustrophobic, ticking percussion, glare in high glass]
 
 [Phase 3 - Unblinking: nonstop sweeping runs, full brass, a white-hot cymbal swell every eight bars]
+
+[Phase 1 - Lidded: tense pulsing strings, each sweep opening into a brass blast, same as the first time]
+
+[Phase 2 - Blinded: narrow and claustrophobic, ticking percussion, glare in high glass]
+
+[Phase 3 - Unblinking: nonstop sweeping runs, full brass, a white-hot cymbal swell every eight bars, biggest]
+
+[Phase 1 - Lidded: tense pulsing strings, each sweep opening into a brass blast]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -121,7 +153,15 @@ Lyrics (structure):
 
 [Theme A: the flute melody returns, the organ breathing fuller]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: bronze chimes and low strings, gusts sweeping across]
+
+[Theme A: pan flute melody over breathing organ chords, same as the first time]
+
+[Theme B: bronze chimes and low strings, gusts sweeping across]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Howl (boss)**
@@ -142,6 +182,14 @@ Lyrics (structure):
 [Phase 2 - Breaking stone: cracking stone percussion, gusts doubled, flutes swirling like dust devils]
 
 [Phase 3 - The cross: everything at once, organ full, brass howling in four directions]
+
+[Phase 1 - Single gales: organ riff and taiko, string glissandos like gusts, short breath-catch stabs, same as the first time]
+
+[Phase 2 - Breaking stone: cracking stone percussion, gusts doubled, flutes swirling like dust devils]
+
+[Phase 3 - The cross: everything at once, organ full, brass howling in four directions, biggest]
+
+[Phase 1 - Single gales: organ riff and taiko, string glissandos like gusts, short breath-catch stabs]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -169,7 +217,15 @@ Lyrics (structure):
 
 [Theme A: the machine rhythm returns with low strings]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: felt piano and copper chimes over the hum drone]
+
+[Theme A: col legno ostinato and metal percussion, clarinet melody, same as the first time]
+
+[Theme B: felt piano and copper chimes over the hum drone]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Tempest Engine (boss)**
@@ -190,6 +246,14 @@ Lyrics (structure):
 [Phase 2 - Thrown sleds: heavier metal hits, cracking cymbals, frantic strings]
 
 [Phase 3 - Runaway: double-time drums, current racing round the orchestra, brass at full power]
+
+[Phase 1 - Idle current: steady machine groove, surging strings, brass stabs, same as the first time]
+
+[Phase 2 - Thrown sleds: heavier metal hits, cracking cymbals, frantic strings]
+
+[Phase 3 - Runaway: double-time drums, current racing round the orchestra, brass at full power, biggest]
+
+[Phase 1 - Idle current: steady machine groove, surging strings, brass stabs]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -217,7 +281,15 @@ Lyrics (structure):
 
 [Theme A: the clarinet returns with glass percussion]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: celesta sparks and harp, a jar hums]
+
+[Theme A: clarinet melody over tiptoeing pizzicato, same as the first time]
+
+[Theme B: celesta sparks and harp, a jar hums]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Wirewidow (boss)**
@@ -238,6 +310,14 @@ Lyrics (structure):
 [Phase 2 - The cracked rings: frantic, cracking glass hits, brass stabs]
 
 [Phase 3 - Unstrung: full-speed chase, galloping strings and drums]
+
+[Phase 1 - The hanging: creeping suspended dread, harpsichord ostinato, glass crashes, same as the first time]
+
+[Phase 2 - The cracked rings: frantic, cracking glass hits, brass stabs]
+
+[Phase 3 - Unstrung: full-speed chase, galloping strings and drums, biggest]
+
+[Phase 1 - The hanging: creeping suspended dread, harpsichord ostinato, glass crashes]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -265,7 +345,15 @@ Lyrics (structure):
 
 [Theme A: flute returns with a soft choir pad]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: warm cello line, crystal bells]
+
+[Theme A: breathy flute melody over celesta and harp, same as the first time]
+
+[Theme B: warm cello line, crystal bells]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Starveling (boss)**
@@ -286,6 +374,14 @@ Lyrics (structure):
 [Phase 2 - Rooted: heavier low brass, dragging string swells]
 
 [Phase 3 - The Eye: burning red, heartbeat timpani, brass motif blazing]
+
+[Phase 1 - Caged: pulsing strings and choir, bells marking each charge, same as the first time]
+
+[Phase 2 - Rooted: heavier low brass, dragging string swells]
+
+[Phase 3 - The Eye: burning red, heartbeat timpani, brass motif blazing, biggest]
+
+[Phase 1 - Caged: pulsing strings and choir, bells marking each charge]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -313,7 +409,15 @@ Lyrics (structure):
 
 [Theme A: cello returns with frame drum]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: recorder and bass clarinet, a faint gnawing rhythm]
+
+[Theme A: cello melody over marimba, same as the first time]
+
+[Theme B: recorder and bass clarinet, a faint gnawing rhythm]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Gnawroot (boss)**
@@ -334,6 +438,14 @@ Lyrics (structure):
 [Phase 2 - Windfall: thudding impacts, faster gnawing strings]
 
 [Phase 3 - Cave-in: collapsing percussion, frantic paired strikes, full horns]
+
+[Phase 1 - Burrow and lunge: rumbling drums, tremolo rises and horn strikes, same as the first time]
+
+[Phase 2 - Windfall: thudding impacts, faster gnawing strings]
+
+[Phase 3 - Cave-in: collapsing percussion, frantic paired strikes, full horns, biggest]
+
+[Phase 1 - Burrow and lunge: rumbling drums, tremolo rises and horn strikes]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -361,7 +473,15 @@ Lyrics (structure):
 
 [Theme A: flute melody returns, warm strings]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: tiptoeing bassoon, harp]
+
+[Theme A: flute and ocarina melody over pizzicato, same as the first time]
+
+[Theme B: tiptoeing bassoon, harp]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: Old Gullet (boss)**
@@ -382,6 +502,14 @@ Lyrics (structure):
 [Phase 2 - Spawning: busy staccato strings, woodwinds hatching]
 
 [Phase 3 - Gorging: faster and heavier, double slams, full brass]
+
+[Phase 1 - Tongue and slam: stomping tuba and timpani slams, same as the first time]
+
+[Phase 2 - Spawning: busy staccato strings, woodwinds hatching]
+
+[Phase 3 - Gorging: faster and heavier, double slams, full brass, biggest]
+
+[Phase 1 - Tongue and slam: stomping tuba and timpani slams]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -409,7 +537,15 @@ Lyrics (structure):
 
 [Theme A: bassoon returns with kitchen percussion]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: clarinet and pot taps, sci-fi glide]
+
+[Theme A: sneaky bassoon over pizzicato, same as the first time]
+
+[Theme B: clarinet and pot taps, sci-fi glide]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Gorger (boss)**
@@ -430,6 +566,14 @@ Lyrics (structure):
 [Phase 2 - Dripping Ceiling: falling-rock timpani, double flops]
 
 [Phase 3 - Vermin: skittering strings, full brass]
+
+[Phase 1 - The Feast: oompah tuba and belly-flop timpani, same as the first time]
+
+[Phase 2 - Dripping Ceiling: falling-rock timpani, double flops]
+
+[Phase 3 - Vermin: skittering strings, full brass, biggest]
+
+[Phase 1 - The Feast: oompah tuba and belly-flop timpani]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -457,7 +601,15 @@ Lyrics (structure):
 
 [Theme A: the waltz returns with felt piano]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: celesta and warm horn]
+
+[Theme A: alto flute waltz melody, same as the first time]
+
+[Theme B: celesta and warm horn]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Duskwing (boss)**
@@ -478,6 +630,14 @@ Lyrics (structure):
 [Phase 2 - The Byres: gusting winds and tug-of-war crescendos]
 
 [Phase 3 - Wary: tense and sparse, then crimson brass strikes]
+
+[Phase 1 - The Stray: swooping strings and beating timpani, same as the first time]
+
+[Phase 2 - The Byres: gusting winds and tug-of-war crescendos]
+
+[Phase 3 - Wary: tense and sparse, then crimson brass strikes, biggest]
+
+[Phase 1 - The Stray: swooping strings and beating timpani]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -505,7 +665,15 @@ Lyrics (structure):
 
 [Theme A: the oboe returns with soft strings]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: bass clarinet and harp, low drone]
+
+[Theme A: oboe lament over creaking strings, same as the first time]
+
+[Theme B: bass clarinet and harp, low drone]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Blightmaw (boss)**
@@ -526,6 +694,14 @@ Lyrics (structure):
 [Phase 2 - Creeping pods: crawling low strings, paired lashes]
 
 [Phase 3 - Rot and one bud: spiralling dissonance, full horns]
+
+[Phase 1 - Pods by the buds: thorny staccato and heartbeat timpani, horns rising, same as the first time]
+
+[Phase 2 - Creeping pods: crawling low strings, paired lashes]
+
+[Phase 3 - Rot and one bud: spiralling dissonance, full horns, biggest]
+
+[Phase 1 - Pods by the buds: thorny staccato and heartbeat timpani, horns rising]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -553,7 +729,15 @@ Lyrics (structure):
 
 [Theme A: the rounds return]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: flute flutter-tongue and felt piano]
+
+[Theme A: glockenspiel ostinato over low strings, same as the first time]
+
+[Theme B: flute flutter-tongue and felt piano]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Duskmother (boss)**
@@ -574,6 +758,14 @@ Lyrics (structure):
 [Phase 2 - Lures and shades: deeper drones, decoy flutters]
 
 [Phase 3 - The dark: sparse and ominous, heartbeat, the light motif guttering]
+
+[Phase 1 - Light under her: fluttering strings and glockenspiel light motif, same as the first time]
+
+[Phase 2 - Lures and shades: deeper drones, decoy flutters]
+
+[Phase 3 - The dark: sparse and ominous, heartbeat, the light motif guttering, biggest]
+
+[Phase 1 - Light under her: fluttering strings and glockenspiel light motif]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -601,7 +793,15 @@ Lyrics (structure):
 
 [Theme A: guzheng returns with reversed swells]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: dizi melody with singing bowls]
+
+[Theme A: guzheng over sparse strings, same as the first time]
+
+[Theme B: dizi melody with singing bowls]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Hollow Sage (boss)**
@@ -622,6 +822,14 @@ Lyrics (structure):
 [Phase 2 - The held binding: tense pipa and strings]
 
 [Phase 3 - The heart: full orchestra, gongs, void swells]
+
+[Phase 1 - The binding: guzheng tremolo and taiko, erhu lead, same as the first time]
+
+[Phase 2 - The held binding: tense pipa and strings]
+
+[Phase 3 - The heart: full orchestra, gongs, void swells, biggest]
+
+[Phase 1 - The binding: guzheng tremolo and taiko, erhu lead]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -649,7 +857,15 @@ Lyrics (structure):
 
 [Theme A: the arpeggio returns, the neon slowly relighting]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: glassy pads and harp]
+
+[Theme A: flute over synth arpeggio and harp, same as the first time]
+
+[Theme B: glassy pads and harp]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the Glare (boss)**
@@ -670,6 +886,14 @@ Lyrics (structure):
 [Phase 2 - Lighthouse: sweeping brass, double dives]
 
 [Phase 3 - Glare pools: bursting synth stabs, full orchestra]
+
+[Phase 1 - Line, ring, dive: pulsing synth bass, string swoops, a plunging dive, same as the first time]
+
+[Phase 2 - Lighthouse: sweeping brass, double dives]
+
+[Phase 3 - Glare pools: bursting synth stabs, full orchestra, biggest]
+
+[Phase 1 - Line, ring, dive: pulsing synth bass, string swoops, a plunging dive]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
@@ -697,7 +921,15 @@ Lyrics (structure):
 
 [Theme A: ragtime piano returns]
 
-[Outro: keep the pulse going, seamless loop back to the start, no fade, no ending]
+[Development: new variation on Theme B, same tempo and energy]
+
+[Theme B: pizzicato and bells]
+
+[Theme A: ragtime piano and clarinet, same as the first time]
+
+[Theme B: pizzicato and bells]
+
+[Outro: keep the pulse going, seamless loop back to Theme A, no fade, no ending]
 ```
 
 **Boss: the House (boss)**
@@ -718,6 +950,14 @@ Lyrics (structure):
 [Phase 2 - Multiball: bouncing percussion, frantic piano]
 
 [Phase 3 - Full tilt: everything at once, full brass]
+
+[Phase 1 - Lanes and bumpers: ragtime piano and brass hits, same as the first time]
+
+[Phase 2 - Multiball: bouncing percussion, frantic piano]
+
+[Phase 3 - Full tilt: everything at once, full brass, biggest]
+
+[Phase 1 - Lanes and bumpers: ragtime piano and brass hits]
 
 [Outro: no slowdown, seamless loop back to Phase 1, no fade, no ending]
 ```
