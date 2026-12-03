@@ -43,12 +43,16 @@ The seam crossfade is already baked into the audio. Loop hard, with no engine cr
 
 Seams were chosen by long-span spectral matching and spot-checked by Suno's listening model. That judge is unreliable: it flags about one in three untouched clips as edited. A person should audition the seams in `preview.html`.
 
+**Which track plays where**
+- **Character creation:** `main theme (extended)` plays while players are prompting custom characters with the Claude game master. Start it from 0 so the intro plays, and loop it as usual.
+
 **Originals**
 - Loops are 2 minutes or longer, except three songs too short to hold a clean 2-minute repeat. These keep shorter loops (`MIN_LOOP_S_OVERRIDE` in the script):
   - dungeon (puzzle) (1): 79 s;
   - grassland (upbeat): 55 s;
   - main theme (experimental): 106 s, which is a near-identical repeat.
 - `dungeon (puzzle).mp3` and `dungeon (puzzle) (1).mp3` are two different takes, not duplicates.
+- `main theme (extended).mp3` was extended on 2026-12-03 from 240 s to 335 s, because the original never repeated itself closely enough for a smooth seam. The original clip `22284d6c…` was continued at 215.6 s with a Suno extension (`eeb7aedb…`) that restates the opening, and the two were joined as `f8277dd5…`. The first 215.6 s are sample-identical to the old file. Its loop runs 97.0 → 260.5 s (163.5 s, score 0.74); the old loop was 139 s with a score of 0.42.
 
 **LAN 3**
 - The songs were generated at about 4 minutes, with a form that deliberately repeats the opening section later, so loops can run well past 2 minutes.
